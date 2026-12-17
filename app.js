@@ -48,6 +48,7 @@ const CAPAS = {
   '2026-11-15': 'Dack Fayden, Helping Hand',
   '2026-11-22': 'Yuna, Grand Summoner',
   '2026-11-29': 'Lord Windgrace',
+  '2026-12-06': 'Commander Spock',
 };
 
 const APELIDOS = {

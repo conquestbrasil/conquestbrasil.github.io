@@ -11,7 +11,7 @@ Site simples (HTML, CSS e JavaScript, sem nada para instalar) que mostra os camp
 | `app.js` | interatividade. No topo ficam a lista de **lojas** (nome e cidade) e os **apelidos** (mesmo player com nomes diferentes) |
 | `dados.json` | os dados da planilha, gerados pelo script |
 | `assets/` | logos |
-| `_ferramentas/Atualizar dados.ps1` | baixa a planilha e gera o `dados.json` (por enquanto só 2026; a aba de 2025 com datas erradas é ignorada) |
+| `_ferramentas/Atualizar dados.ps1` | baixa a planilha e gera o `dados.json` (por enquanto só 2026). As abas de 2025 com o ano errado nas datas (ex.: `DEZ (14 a 20)` de 2025, gravada como 2026) são ignoradas: o script lê as abas da mais nova para a mais antiga e pula, com aviso, qualquer aba mais recente que uma já lida |
 | `_ferramentas/Preparar artes.ps1` | pega a arte de cada comandante na pasta **Artes MTG** (se faltar ou for pequena, baixa do **mtgpics** e salva lá com o nome oficial), faz uma cópia leve em `artes/` e gera o `artes.json`. Sem arte local, o site usa a do Scryfall |
 | `artes/`, `artes.json` | artes dos comandantes usadas no site (cópias leves; comandante repetido reaproveita a que já existe) |
 | `_ferramentas/enquadramento.json` | enquadramento de cada arte, como nos slides: `foco` [x, y] = ponto do rosto (0 a 1) e `zoom`. Opcional: `zoomM`, um zoom só para o card do celular (a arte lá é mais larga e corta mais em altura; use 1 quando o rosto for grande e ficar cortado). Arte nova sem entrada fica centralizada: acrescentar aqui e rodar o `Preparar artes.ps1` de novo |

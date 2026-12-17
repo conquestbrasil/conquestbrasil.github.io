@@ -257,6 +257,19 @@
                                          "zoom":  1.15
                                      }
                                  ],
+    "Commander Spock":  [
+                            {
+                                "arquivo":  "artes/commander-spock.jpg",
+                                "artista":  "Sam Kennedy",
+                                "w":  1000,
+                                "h":  563,
+                                "foco":  [
+                                             0.5,
+                                             0.22
+                                         ],
+                                "zoom":  1
+                            }
+                        ],
     "Crystal, Inhuman Princess":  [
                                       {
                                           "arquivo":  "artes/crystal-inhuman-princess.jpg",
@@ -491,6 +504,19 @@
                                      "zoom":  1.2
                                  }
                              ],
+    "Heliod, Sun-Crowned":  [
+                                {
+                                    "arquivo":  "artes/heliod-sun-crowned.jpg",
+                                    "artista":  "Lius Lasahido",
+                                    "w":  1000,
+                                    "h":  735,
+                                    "foco":  [
+                                                 0.352,
+                                                 0.19
+                                             ],
+                                    "zoom":  1.3
+                                }
+                            ],
     "Hidetsugu and Kairi":  [
                                 {
                                     "arquivo":  "artes/hidetsugu-and-kairi.jpg",
@@ -1492,6 +1518,30 @@
                                       "zoom":  1.15
                                   }
                               ],
+    "Wilson \u0026 Noble Heritage":  [
+                                         {
+                                             "arquivo":  "artes/wilson-refined-grizzly.jpg",
+                                             "artista":  "Ilse Gort",
+                                             "w":  1000,
+                                             "h":  781,
+                                             "foco":  [
+                                                          0.4,
+                                                          0.22
+                                                      ],
+                                             "zoom":  1.1
+                                         },
+                                         {
+                                             "arquivo":  "artes/noble-heritage.jpg",
+                                             "artista":  "Dallas Williams",
+                                             "w":  1000,
+                                             "h":  781,
+                                             "foco":  [
+                                                          0.38,
+                                                          0.33
+                                                      ],
+                                             "zoom":  1.1
+                                         }
+                                     ],
     "Wilson, Refined Grizzly \u0026 Noble Heritage":  [
                                                           {
                                                               "arquivo":  "artes/wilson-refined-grizzly.jpg",
