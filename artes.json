@@ -1542,30 +1542,6 @@
                                              "zoom":  1.1
                                          }
                                      ],
-    "Wilson, Refined Grizzly \u0026 Noble Heritage":  [
-                                                          {
-                                                              "arquivo":  "artes/wilson-refined-grizzly.jpg",
-                                                              "artista":  "Ilse Gort",
-                                                              "w":  1000,
-                                                              "h":  781,
-                                                              "foco":  [
-                                                                           0.4,
-                                                                           0.22
-                                                                       ],
-                                                              "zoom":  1.1
-                                                          },
-                                                          {
-                                                              "arquivo":  "artes/noble-heritage.jpg",
-                                                              "artista":  "Dallas Williams",
-                                                              "w":  1000,
-                                                              "h":  781,
-                                                              "foco":  [
-                                                                           0.38,
-                                                                           0.33
-                                                                       ],
-                                                              "zoom":  1.1
-                                                          }
-                                                      ],
     "Winota, Joiner of Forces":  [
                                      {
                                          "arquivo":  "artes/winota-joiner-of-forces.jpg",
