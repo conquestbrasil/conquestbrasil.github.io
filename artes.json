@@ -25,6 +25,19 @@
                                           "zoom":  1.15
                                       }
                                   ],
+    "Anikthea, Hand of Erebos":  [
+                                     {
+                                         "arquivo":  "artes/anikthea-hand-of-erebos.jpg",
+                                         "artista":  "Magali Villeneuve",
+                                         "w":  1000,
+                                         "h":  721,
+                                         "foco":  [
+                                                      0.565,
+                                                      0.15
+                                                  ],
+                                         "zoom":  1.6
+                                     }
+                                 ],
     "Animar, Soul of Elements":  [
                                      {
                                          "arquivo":  "artes/animar-soul-of-elements.jpg",
@@ -557,6 +570,30 @@
                                   "zoom":  1.3
                               }
                           ],
+    "Jeska \u0026 Ishai":  [
+                               {
+                                   "arquivo":  "artes/jeska-thrice-reborn.jpg",
+                                   "artista":  "Yongjae Choi",
+                                   "w":  768,
+                                   "h":  1040,
+                                   "foco":  [
+                                                0.5,
+                                                0.3
+                                            ],
+                                   "zoom":  1.2
+                               },
+                               {
+                                   "arquivo":  "artes/ishai-ojutai-dragonspeaker-borderless.jpg",
+                                   "artista":  "Maxime Minard",
+                                   "w":  1000,
+                                   "h":  1217,
+                                   "foco":  [
+                                                0.497,
+                                                0.33
+                                            ],
+                                   "zoom":  1.7
+                               }
+                           ],
     "Jeska \u0026 Kraum":  [
                                {
                                    "arquivo":  "artes/jeska-thrice-reborn.jpg",
@@ -1054,6 +1091,19 @@
                                             "zoom":  1.2
                                         }
                                     ],
+    "Omnath, Locus of Creation":  [
+                                      {
+                                          "arquivo":  "artes/omnath-locus-of-creation.jpg",
+                                          "artista":  "Chris Rahn",
+                                          "w":  1000,
+                                          "h":  758,
+                                          "foco":  [
+                                                       0.47,
+                                                       0.27
+                                                   ],
+                                          "zoom":  1.15
+                                      }
+                                  ],
     "Ozai, the Phoenix King":  [
                                    {
                                        "arquivo":  "artes/ozai-the-phoenix-king.jpg",
@@ -1197,6 +1247,19 @@
                                          "zoom":  1.1
                                      }
                                  ],
+    "Sarek, Federation Ambassador":  [
+                                         {
+                                             "arquivo":  "artes/sarek-federation-ambassador.jpg",
+                                             "artista":  "Darren Tan",
+                                             "w":  800,
+                                             "h":  800,
+                                             "foco":  [
+                                                          0.52,
+                                                          0.17
+                                                      ],
+                                             "zoom":  1.6
+                                         }
+                                     ],
     "Shorikai, Genesis Engine":  [
                                      {
                                          "arquivo":  "artes/shorikai-genesis-engine.jpg",
