@@ -272,7 +272,9 @@ async function fundoShowdown() {
   const artes = (await artesDoComandante(ultimo.comandante)).slice(0, 1);
   $('#sd-fundo').innerHTML = artes.map((a) => {
     const [fx, fy] = a.foco || [0.5, 0.35];
-    return `<img src="${esc(a.url)}" alt="" loading="lazy" style="object-position:${fx * 100}% ${fy * 100}%">`;
+    // "fundoY" (enquadramento.json): desce a arte quando o rosto fica alto demais, esfumando a borda de cima
+    const desce = a.fundoY ? `;transform:translateY(${a.fundoY * 100}%);-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)` : '';
+    return `<img src="${esc(a.url)}" alt="" loading="lazy" style="object-position:${fx * 100}% ${a.fundoY ? 0 : fy * 100}%${desce}">`;
   }).join('');
 }
 

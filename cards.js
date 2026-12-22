@@ -47,7 +47,7 @@ let ARTES_LOCAIS = {};
 async function artesDoComandante(cmd) {
   if (!cmd) return []; // comandante não informado na planilha
   const loc = ARTES_LOCAIS[cmd];
-  if (loc && loc.length) return loc.map((a) => ({ url: a.arquivo, artista: a.artista || '', w: a.w, h: a.h, foco: a.foco, zoom: a.zoom, zoomM: a.zoomM }));
+  if (loc && loc.length) return loc.map((a) => ({ url: a.arquivo, artista: a.artista || '', w: a.w, h: a.h, foco: a.foco, zoom: a.zoom, zoomM: a.zoomM, fundoY: a.fundoY }));
   if (cacheArte[cmd]) return cacheArte[cmd];
   const frente = cmd.split('//')[0].trim();
   let artes;
