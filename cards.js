@@ -426,7 +426,7 @@ function cardSVGShowdown(s) {
         <text x="1046.25" y="1251.2"><tspan font-weight="500">E: </tspan><tspan font-weight="400">${sd.e}</tspan></text>
       </g>
     </g>
-    <polygon points="1150.55,1277.27 10,1321.55 1150.55,1321.55" fill="${VERMELHO}"/>`, 'link-arte')}
+    <polygon points="1155.55,1277.08 5,1321.74 5,1325.55 1155.55,1325.55" fill="${VERMELHO}"/>`, 'link-arte')}
     ${lnk(s.evento, `<rect class="botao" x="56.33" y="1195.27" width="402.86" height="81" fill="url(#g-sd-link)"/>
       <path transform="translate(108.21 1212.63) scale(1 -1)" fill="#001919" d="${ICONE_SD[0]}"/>
       <path transform="translate(106.89 1226.57) scale(1 -1)" fill="#e5ffff" fill-rule="evenodd" d="${ICONE_SD[1]}"/>

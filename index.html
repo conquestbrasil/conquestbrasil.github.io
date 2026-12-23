@@ -72,8 +72,8 @@
       <nav class="menu">
         <a href="#semana">Semana</a>
         <a href="#temporada">Temporada</a>
-        <a href="#historico">Histórico</a>
         <a href="#showdown">Showdown</a>
+        <a href="#historico">Histórico</a>
       </nav>
     </div>
   </header>
@@ -124,6 +124,20 @@
       </div>
     </section>
 
+    <section id="showdown" class="bloco">
+      <!-- fundo: arte do último campeão, em P&B, 20% e granulado (preenchido pelo app.js) -->
+      <div class="sd-fundo" id="sd-fundo" aria-hidden="true"></div>
+      <div class="sd-cab">
+        <h2 class="titulo-sd"><img src="assets/showdown-logo.png" alt="Conquest Showdown" width="744" height="347"></h2>
+        <div class="seletor seletor-sd" role="group" aria-label="Escolher season">
+          <button class="btn-seta" id="sd-ant" aria-label="Season anterior">‹</button>
+          <select id="sel-season" aria-label="Season"></select>
+          <button class="btn-seta" id="sd-prox" aria-label="Próxima season">›</button>
+        </div>
+      </div>
+      <div class="grade-showdown" id="showdown-lista"></div>
+    </section>
+
     <section id="historico" class="bloco">
       <h2 class="titulo">Histórico</h2>
       <div class="filtros">
@@ -137,20 +151,6 @@
           <tbody id="linhas"></tbody>
         </table>
       </div>
-    </section>
-
-    <section id="showdown" class="bloco">
-      <!-- fundo: arte do último campeão, em P&B, 20% e granulado (preenchido pelo app.js) -->
-      <div class="sd-fundo" id="sd-fundo" aria-hidden="true"></div>
-      <div class="sd-cab">
-        <h2 class="titulo-sd"><img src="assets/showdown-logo.png" alt="Conquest Showdown" width="744" height="347"></h2>
-        <div class="seletor seletor-sd" role="group" aria-label="Escolher season">
-          <button class="btn-seta" id="sd-ant" aria-label="Season anterior">‹</button>
-          <select id="sel-season" aria-label="Season"></select>
-          <button class="btn-seta" id="sd-prox" aria-label="Próxima season">›</button>
-        </div>
-      </div>
-      <div class="grade-showdown" id="showdown-lista"></div>
     </section>
   </main>
 

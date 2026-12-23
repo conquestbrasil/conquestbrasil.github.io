@@ -96,8 +96,8 @@ h1 {
 }
 .btn-seta:hover:not(:disabled) { background: #fff; color: var(--azul); }
 .btn-seta:disabled { opacity: .35; cursor: default; }
-.resumo-semana { grid-area: resumo; display: flex; gap: 10px; justify-self: end; }
-.chip { border: 2px solid rgba(255,255,255,.5); border-radius: var(--raio); padding: 8px 14px; text-align: center; min-width: 92px; }
+.resumo-semana { grid-area: resumo; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; justify-self: stretch; } /* mesma largura da barra das semanas */
+.chip { border: 2px solid rgba(255,255,255,.5); border-radius: var(--raio); padding: 9.5px 6px 6.5px; text-align: center; min-width: 0; }
 .chip b { display: block; font-family: var(--fonte-titulo); font-style: italic; font-weight: 800; font-size: 34px; line-height: 1; }
 .chip { display: flex; flex-direction: column; justify-content: center; align-items: center; } /* texto centralizado na caixa */
 .chip span { display: block; line-height: 1.1; margin-top: 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; opacity: .85; }
@@ -200,15 +200,16 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
 .tabela .data b { color: var(--tinta); }
 
 /* ---------- Showdown ---------- */
-/* Faixa no preto Conquest: começa em diagonal por trás do histórico e vai até o rodapé */
+/* Faixa no preto Conquest: começa em diagonal por trás da temporada e termina em diagonal antes do histórico */
 html, body { overflow-x: clip; } /* no celular, nada pode vazar para a direita (o navegador deixaria arrastar a página de lado) */
-#historico > * { position: relative; z-index: 1; }
+#temporada > * { position: relative; z-index: 1; }
 #showdown { position: relative; z-index: 0; color: #fff; }
 #showdown::before {
   content: ""; position: absolute; z-index: -1; left: 50%; width: 100vw; transform: translateX(-50%);
-  top: calc(-70px - 8vw); bottom: -64px; background: var(--preto);
-  clip-path: polygon(0 8vw, 100% 0, 100% 100%, 0 100%);
+  top: calc(-70px - 8vw); bottom: calc(-40px - 8vw); background: var(--preto);
+  clip-path: polygon(0 8vw, 100% 0, 100% calc(100% - 8vw), 0 100%);
 }
+#historico { margin-top: calc(40px + 8vw); }
 #showdown .nota { color: #c9c9cf; }
 /* Fundo: arte do último campeão em P&B, 20% de opacidade, com granulado; some em degradê para baixo */
 .sd-fundo {
@@ -263,7 +264,7 @@ html, body { overflow-x: clip; } /* no celular, nada pode vazar para a direita (
   .hero-in { grid-template-columns: 1fr; grid-template-areas: "txt" "sel" "resumo"; padding: 40px 16px 88px; }
   .seletor, .resumo-semana { justify-self: stretch; }
   .seletor select { flex: 1; min-width: 0; }
-  .resumo-semana .chip { flex: 1; min-width: 0; }
+
   main { padding: 0 16px; }
   .ranking li { grid-template-columns: 28px 1fr; }
   .rk-barra { grid-column: 2; }
