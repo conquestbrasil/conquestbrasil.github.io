@@ -50,6 +50,7 @@ const CAPAS = {
   '2026-11-29': 'Lord Windgrace',
   '2026-12-06': 'Commander Spock',
   '2026-12-13': 'Jeska & Ishai',
+  '2026-12-20': 'Bard, Heir of Girion',
 };
 
 const APELIDOS = {

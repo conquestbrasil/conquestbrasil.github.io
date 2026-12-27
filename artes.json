@@ -166,6 +166,19 @@
                                       "zoom":  1.25
                                   }
                               ],
+    "Bard, Heir of Girion":  [
+                                 {
+                                     "arquivo":  "artes/bard-heir-of-girion.jpg",
+                                     "artista":  "Narendra Bintara Adi",
+                                     "w":  626,
+                                     "h":  457,
+                                     "foco":  [
+                                                  0.48,
+                                                  0.34
+                                              ],
+                                     "zoom":  1.35
+                                 }
+                             ],
     "Belbe, Corrupted Observer":  [
                                       {
                                           "arquivo":  "artes/belbe-corrupted-observer.jpg",
@@ -1582,6 +1595,19 @@
                                       "zoom":  1.15
                                   }
                               ],
+    "Wiccan, Rising Magician":  [
+                                    {
+                                        "arquivo":  "artes/wiccan-rising-magician.jpg",
+                                        "artista":  "Josu Hernaiz",
+                                        "w":  626,
+                                        "h":  457,
+                                        "foco":  [
+                                                     0.42,
+                                                     0.29
+                                                 ],
+                                        "zoom":  1.4
+                                    }
+                                ],
     "Wilson \u0026 Noble Heritage":  [
                                          {
                                              "arquivo":  "artes/wilson-refined-grizzly.jpg",
