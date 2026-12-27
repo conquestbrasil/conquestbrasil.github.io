@@ -59,7 +59,7 @@ const APELIDOS = {
   "Ami aram": "Ami",
   "bruno lino felix": "Bruno Lino Felix",
   "Bruno Lino": "Bruno Lino Felix",
-  "Caique dias": "Caíque Dias",
+  "Caique dias": "Caique Holanda de Sousa",
   "cesar Agmon": "Cesar",
   "Daneiel de Lima": "Daniel de Lima",
   "Daniel Araújo Sobrinho": "Daniel Sobrinho",
