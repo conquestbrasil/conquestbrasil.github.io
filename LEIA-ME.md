@@ -10,7 +10,7 @@ Site simples (HTML, CSS e JavaScript, sem nada para instalar) que mostra os camp
 | `estilo.css` | visual (cores, fontes, cards) |
 | `app.js` | interatividade. No topo ficam a lista de **lojas** (nome e cidade) e os **apelidos** (mesmo player com nomes diferentes) |
 | `dados.json` | os dados da planilha, gerados pelo script |
-| `assets/` | logos |
+| `assets/` | logos e `previa.jpg` (1200 x 630), a imagem que aparece quando alguém manda o link do site; para trocar, salvar outra por cima com o mesmo tamanho |
 | `_ferramentas/Atualizar dados.ps1` | baixa a planilha e gera o `dados.json` (todas as semanas desde 2025). Linhas sem campeão (`***` ou `xxx`) são ignoradas; linha com campeão e saldo, mas comandante `***`, entra sem comandante. As abas são lidas da mais nova para a mais antiga; uma aba fora dessa ordem é ignorada, com aviso (conferir o ano das datas). Quatro torneios de junho de 2025 sem loja na planilha recebem a loja por uma lista no próprio script (`$lojaQueFalta`) |
 | `_ferramentas/Preparar artes.ps1` | pega a arte de cada comandante na pasta **Artes MTG** (se faltar ou for pequena, baixa do **mtgpics** e salva lá com o nome oficial), faz uma cópia leve em `artes/` e gera o `artes.json`. Sem arte local, o site usa a do Scryfall |
 | `artes/`, `artes.json` | artes dos comandantes usadas no site (cópias leves; comandante repetido reaproveita a que já existe) |
