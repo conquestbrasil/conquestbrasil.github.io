@@ -203,6 +203,7 @@ function mostrarSemana(i) {
 
 /* ---------------- Temporada ---------------- */
 // Seletor por semestre: a season mais nova é a 0. Números, gráfico e rankings contam só a season escolhida.
+// A última opção é '' = All Time: junta todas as seasons (e o gráfico passa a ser por season).
 let TEMPORADAS = [], temporadaAtual = 0, EVENTOS_T = [];
 function agrupar(campo) {
   const g = new Map();
@@ -223,13 +224,13 @@ function agrupar(campo) {
 function mostrarTemporada(i) {
   temporadaAtual = Math.max(0, Math.min(TEMPORADAS.length - 1, i));
   const t = TEMPORADAS[temporadaAtual];
-  EVENTOS_T = EVENTOS.filter((e) => temporadaDe(e.data) === t);
+  EVENTOS_T = EVENTOS.filter((e) => !t || temporadaDe(e.data) === t);
   rankingTodos = false;
-  $('#ano').textContent = t;
+  $('#ano').textContent = t || 'All Time';
   $('#sel-temporada').value = String(temporadaAtual);
   $('#tp-ant').disabled = temporadaAtual >= TEMPORADAS.length - 1;
   $('#tp-prox').disabled = temporadaAtual === 0;
-  const semanas = DADOS.semanas.filter((s) => s.eventos.some((e) => temporadaDe(e.data) === t)).length;
+  const semanas = DADOS.semanas.filter((s) => s.eventos.some((e) => !t || temporadaDe(e.data) === t)).length;
   const soma = EVENTOS_T.reduce((t, e) => t + (e.players || 0), 0);
   const tiles = [
     [EVENTOS_T.length, 'eventos'], [semanas, 'semanas de report'], [soma.toLocaleString('pt-BR'), 'vagas jogadas'],
@@ -237,24 +238,31 @@ function mostrarTemporada(i) {
   ];
   $('#tiles').innerHTML = tiles.map(([n, t]) => `<div class="tile"><b>${n}</b><span>${t}</span></div>`).join('');
 
-  // eventos por mês
-  const porMes = Array(12).fill(0);
-  for (const e of EVENTOS_T) porMes[data(e.data).getMonth()]++;
-  const comEvento = EVENTOS_T.map((e) => data(e.data).getMonth());
-  const primeiro = Math.min(...comEvento);
-  const meses = porMes.slice(primeiro, Math.max(...comEvento) + 1);
-  const max = Math.max(...meses);
-  $('#por-mes').innerHTML = meses.map((n, i) =>
-    `<div class="col" data-dica="<b>${MESES[primeiro + i].toUpperCase()}</b>: ${plural(n, 'evento', 'eventos')}"><span class="col-val">${n || ''}</span><div class="col-barra" style="height:calc((100% - 26px) * ${(n / max).toFixed(3)})"></div></div>`).join('');
-  $('#por-mes-rot').innerHTML = meses.map((_, i) => `<span>${MESES[primeiro + i]}</span>`).join('');
+  // eventos por mês (no All Time, por season, da mais antiga para a mais nova)
+  let barras; // [rótulo, nº de eventos]
+  if (t) {
+    const porMes = Array(12).fill(0);
+    for (const e of EVENTOS_T) porMes[data(e.data).getMonth()]++;
+    const comEvento = EVENTOS_T.map((e) => data(e.data).getMonth());
+    const primeiro = Math.min(...comEvento);
+    barras = porMes.slice(primeiro, Math.max(...comEvento) + 1).map((n, i) => [MESES[primeiro + i], n]);
+  } else {
+    barras = TEMPORADAS.filter(Boolean).reverse().map((x) => [x, EVENTOS.filter((e) => temporadaDe(e.data) === x).length]);
+  }
+  $('#por-mes-titulo').textContent = t ? 'Eventos por mês' : 'Eventos por season';
+  const max = Math.max(...barras.map((b) => b[1]));
+  $('#por-mes').innerHTML = barras.map(([r, n]) =>
+    `<div class="col" data-dica="<b>${r.toUpperCase()}</b>: ${plural(n, 'evento', 'eventos')}"><span class="col-val">${n || ''}</span><div class="col-barra" style="height:calc((100% - 26px) * ${(n / max).toFixed(3)})"></div></div>`).join('');
+  $('#por-mes-rot').innerHTML = barras.map(([r]) => `<span>${r}</span>`).join('');
   mostrarRanking();
 }
 function mostrarRanking() {
   const lista = agrupar(rankingTipo);
+  const onde = TEMPORADAS[temporadaAtual] ? 'na season' : 'em todas as seasons';
   const notas = {
-    player: 'Títulos na season. Clique num nome para ver as vitórias.',
+    player: `Títulos ${onde}. Clique num nome para ver as vitórias.`,
     comandante: 'Comandantes com mais títulos. Clique para ver quem jogou.',
-    loja: 'Eventos por loja na season.',
+    loja: `Eventos por loja ${onde}.`,
   };
   $('#nota-ranking').textContent = notas[rankingTipo];
   const vis = rankingTodos ? lista : lista.slice(0, 10);
@@ -374,6 +382,8 @@ async function iniciar() {
   $('#tp-ant').addEventListener('click', () => mostrarTemporada(temporadaAtual + 1));
   $('#tp-prox').addEventListener('click', () => mostrarTemporada(temporadaAtual - 1));
   $('#filtro-temporada').addEventListener('change', mostrarHistorico);
+  TEMPORADAS.push(''); // All Time, depois da season mais antiga
+  $('#sel-temporada').insertAdjacentHTML('beforeend', `<option value="${TEMPORADAS.length - 1}">ALL TIME</option>`);
   mostrarTemporada(0);
   $('#abas-ranking').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;

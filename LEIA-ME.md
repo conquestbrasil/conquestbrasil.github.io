@@ -32,6 +32,7 @@ Site simples (HTML, CSS e JavaScript, sem nada para instalar) que mostra os camp
 
 - Season = **semestre da data do evento**: `2026/1` vai de janeiro a junho e `2026/2`, de julho a dezembro. A season nova aparece sozinha no seletor quando entra o primeiro evento dela.
 - Os números, o gráfico por mês e o ranking mostram a season escolhida. O Histórico tem filtro próprio e, ao clicar num nome do ranking, abre na mesma season.
+- A última opção do seletor é **ALL TIME**: junta todas as seasons nos números e no ranking, e o gráfico passa a ser por season.
 - O Showdown não segue os semestres: tem as seasons dele, de 12 edições (abaixo).
 
 ## Showdown: seasons e fundo
