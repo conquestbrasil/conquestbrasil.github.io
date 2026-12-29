@@ -12,6 +12,45 @@
                                         "zoom":  1.3
                                     }
                                 ],
+    "Agatha of the Vile Cauldron":  [
+                                        {
+                                            "arquivo":  "artes/agatha-of-the-vile-cauldron.jpg",
+                                            "artista":  "Jason A. Engle",
+                                            "w":  1000,
+                                            "h":  721,
+                                            "foco":  [
+                                                         0.38,
+                                                         0.24
+                                                     ],
+                                            "zoom":  1.3
+                                        }
+                                    ],
+    "Ajani, Nacatl Pariah":  [
+                                 {
+                                     "arquivo":  "artes/ajani-nacatl-pariah.jpg",
+                                     "artista":  "Chris Rallis",
+                                     "w":  1000,
+                                     "h":  721,
+                                     "foco":  [
+                                                  0.5,
+                                                  0.27
+                                              ],
+                                     "zoom":  1.3
+                                 }
+                             ],
+    "Alela, Cunning Conqueror":  [
+                                     {
+                                         "arquivo":  "artes/alela-cunning-conqueror.jpg",
+                                         "artista":  "Livia Prima",
+                                         "w":  1000,
+                                         "h":  721,
+                                         "foco":  [
+                                                      0.45,
+                                                      0.2
+                                                  ],
+                                         "zoom":  1.3
+                                     }
+                                 ],
     "Alexios, Deimos of Kosmos":  [
                                       {
                                           "arquivo":  "artes/alexios-deimos-of-kosmos.jpg",
@@ -38,6 +77,19 @@
                                          "zoom":  1.6
                                      }
                                  ],
+    "Anim Pakal, Thousandth Moon":  [
+                                        {
+                                            "arquivo":  "artes/anim-pakal-thousandth-moon.jpg",
+                                            "artista":  "Chris Rahn",
+                                            "w":  1000,
+                                            "h":  748,
+                                            "foco":  [
+                                                         0.46,
+                                                         0.3
+                                                     ],
+                                            "zoom":  1.5
+                                        }
+                                    ],
     "Animar, Soul of Elements":  [
                                      {
                                          "arquivo":  "artes/animar-soul-of-elements.jpg",
@@ -64,6 +116,19 @@
                                          "zoom":  1.1
                                      }
                                  ],
+    "Aragorn, King of Gondor":  [
+                                    {
+                                        "arquivo":  "artes/aragorn-king-of-gondor.jpg",
+                                        "artista":  "Yongjae Choi",
+                                        "w":  626,
+                                        "h":  457,
+                                        "foco":  [
+                                                     0.51,
+                                                     0.2
+                                                 ],
+                                        "zoom":  1.2
+                                    }
+                                ],
     "Aragorn, the Uniter":  [
                                 {
                                     "arquivo":  "artes/aragorn-the-uniter.jpg",
@@ -77,30 +142,67 @@
                                     "zoom":  1.25
                                 }
                             ],
-    "Ardenn \u0026 Yoshimaru":  [
-                                    {
-                                        "arquivo":  "artes/ardenn-intrepid-archaeologist.jpg",
-                                        "artista":  "Jason Rainville",
-                                        "w":  1000,
-                                        "h":  735,
-                                        "foco":  [
-                                                     0.4,
-                                                     0.3
-                                                 ],
-                                        "zoom":  1
-                                    },
-                                    {
-                                        "arquivo":  "artes/yoshimaru-ever-faithful.jpg",
-                                        "artista":  "Ilse Gort",
-                                        "w":  1000,
-                                        "h":  781,
-                                        "foco":  [
-                                                     0.5,
-                                                     0.4
-                                                 ],
-                                        "zoom":  1.3
-                                    }
-                                ],
+    "Arcum Dagsson":  [
+                          {
+                              "arquivo":  "artes/arcum-dagsson.jpg",
+                              "artista":  "Pete Venters",
+                              "w":  630,
+                              "h":  463,
+                              "foco":  [
+                                           0.62,
+                                           0.14
+                                       ],
+                              "zoom":  1.3
+                          }
+                      ],
+    "Ardenn \u0026 Kraum":  [
+                                {
+                                    "arquivo":  "artes/ardenn-intrepid-archaeologist.jpg",
+                                    "artista":  "Jason Rainville",
+                                    "w":  1000,
+                                    "h":  735,
+                                    "foco":  [
+                                                 0.4,
+                                                 0.3
+                                             ],
+                                    "zoom":  1
+                                },
+                                {
+                                    "arquivo":  "artes/kraum-ludevic-s-opus.jpg",
+                                    "artista":  "Aaron Miller",
+                                    "w":  1000,
+                                    "h":  743,
+                                    "foco":  [
+                                                 0.5,
+                                                 0.35
+                                             ],
+                                    "zoom":  1
+                                }
+                            ],
+    "Ardenn \u0026 Tana":  [
+                               {
+                                   "arquivo":  "artes/ardenn-intrepid-archaeologist.jpg",
+                                   "artista":  "Jason Rainville",
+                                   "w":  1000,
+                                   "h":  735,
+                                   "foco":  [
+                                                0.4,
+                                                0.3
+                                            ],
+                                   "zoom":  1
+                               },
+                               {
+                                   "arquivo":  "artes/tana-the-bloodsower.jpg",
+                                   "artista":  "Magali Villeneuve",
+                                   "w":  768,
+                                   "h":  432,
+                                   "foco":  [
+                                                0.42,
+                                                0.32
+                                            ],
+                                   "zoom":  1
+                               }
+                           ],
     "Ashling, Flame Dancer":  [
                                   {
                                       "arquivo":  "artes/ashling-flame-dancer.jpg",
@@ -114,19 +216,19 @@
                                       "zoom":  1
                                   }
                               ],
-    "Ashling, Rekindled // Ashling, Rimebound":  [
-                                                     {
-                                                         "arquivo":  "artes/ashling-rekindled.jpg",
-                                                         "artista":  "Ilse Gort",
-                                                         "w":  1000,
-                                                         "h":  518,
-                                                         "foco":  [
-                                                                      0.5,
-                                                                      0.32
-                                                                  ],
-                                                         "zoom":  1.2
-                                                     }
-                                                 ],
+    "Ashling, Rekindled":  [
+                               {
+                                   "arquivo":  "artes/ashling-rekindled.jpg",
+                                   "artista":  "Ilse Gort",
+                                   "w":  1000,
+                                   "h":  518,
+                                   "foco":  [
+                                                0.5,
+                                                0.32
+                                            ],
+                                   "zoom":  1.2
+                               }
+                           ],
     "Ashling, the Limitless":  [
                                    {
                                        "arquivo":  "artes/ashling-the-limitless.jpg",
@@ -166,6 +268,33 @@
                                       "zoom":  1.25
                                   }
                               ],
+    "Baba Lysaga, Night Witch":  [
+                                     {
+                                         "arquivo":  "artes/baba-lysaga-night-witch.jpg",
+                                         "artista":  "Slawomir Maniak",
+                                         "w":  1000,
+                                         "h":  735,
+                                         "foco":  [
+                                                      0.42,
+                                                      0.36
+                                                  ],
+                                         "zoom":  1.3
+                                     }
+                                 ],
+    "Baral, Chief of Compliance":  [
+                                       {
+                                           "arquivo":  "artes/baral-chief-of-compliance.jpg",
+                                           "artista":  "Wesley Burt",
+                                           "w":  1000,
+                                           "h":  734,
+                                           "foco":  [
+                                                        0.44,
+                                                        0.13
+                                                    ],
+                                           "zoom":  1.2,
+                                           "zoomM":  1.4
+                                       }
+                                   ],
     "Bard, Heir of Girion":  [
                                  {
                                      "arquivo":  "artes/bard-heir-of-girion.jpg",
@@ -177,6 +306,19 @@
                                                   0.34
                                               ],
                                      "zoom":  1.35
+                                 }
+                             ],
+    "Baylen, the Haymaker":  [
+                                 {
+                                     "arquivo":  "artes/baylen-the-haymaker.jpg",
+                                     "artista":  "Ryan Pancoast",
+                                     "w":  1000,
+                                     "h":  771,
+                                     "foco":  [
+                                                  0.61,
+                                                  0.25
+                                              ],
+                                     "zoom":  1.2
                                  }
                              ],
     "Belbe, Corrupted Observer":  [
@@ -231,6 +373,43 @@
                                          "zoom":  1
                                      }
                                  ],
+    "Breena, the Demagogue":  [
+                                  {
+                                      "arquivo":  "artes/breena-the-demagogue.jpg",
+                                      "artista":  "Simon Dominic",
+                                      "w":  1000,
+                                      "h":  751,
+                                      "foco":  [
+                                                   0.51,
+                                                   0.22
+                                               ],
+                                      "zoom":  1.3
+                                  }
+                              ],
+    "Burakos \u0026 Clan Crafter":  [
+                                        {
+                                            "arquivo":  "artes/burakos-party-leader.jpg",
+                                            "artista":  "Caroline Gariba",
+                                            "w":  1000,
+                                            "h":  779,
+                                            "foco":  [
+                                                         0.5,
+                                                         0.23
+                                                     ],
+                                            "zoom":  1.2
+                                        },
+                                        {
+                                            "arquivo":  "artes/clan-crafter.jpg",
+                                            "artista":  "Yeong-Hao Han",
+                                            "w":  745,
+                                            "h":  460,
+                                            "foco":  [
+                                                         0.45,
+                                                         0.38
+                                                     ],
+                                            "zoom":  1.2
+                                        }
+                                    ],
     "Caesar, Legion\u0027s Emperor":  [
                                           {
                                               "arquivo":  "artes/caesar-legion-s-emperor.jpg",
@@ -257,6 +436,19 @@
                                              "zoom":  1
                                          }
                                      ],
+    "Celes, Rune Knight":  [
+                               {
+                                   "arquivo":  "artes/celes-rune-knight.jpg",
+                                   "artista":  "Néstor Ossandón Leal",
+                                   "w":  1000,
+                                   "h":  795,
+                                   "foco":  [
+                                                0.46,
+                                                0.31
+                                            ],
+                                   "zoom":  1.4
+                               }
+                           ],
     "Chatterfang, Squirrel General":  [
                                           {
                                               "arquivo":  "artes/chatterfang-squirrel-general.jpg",
@@ -322,6 +514,56 @@
                                           "zoom":  1.3
                                       }
                                   ],
+    "Dargo \u0026 Kydele":  [
+                                {
+                                    "arquivo":  "artes/dargo-the-shipwrecker.jpg",
+                                    "artista":  "Zoltan Boros",
+                                    "w":  1000,
+                                    "h":  735,
+                                    "foco":  [
+                                                 0.5,
+                                                 0.35
+                                             ],
+                                    "zoom":  1
+                                },
+                                {
+                                    "arquivo":  "artes/kydele-chosen-of-kruphix.jpg",
+                                    "artista":  "Bastien L. Deharme",
+                                    "w":  1000,
+                                    "h":  754,
+                                    "foco":  [
+                                                 0.61,
+                                                 0.22
+                                             ],
+                                    "zoom":  1.5
+                                }
+                            ],
+    "Deadpool, Trading Card":  [
+                                   {
+                                       "arquivo":  "artes/deadpool-trading-card.jpg",
+                                       "artista":  "Justine Cruz",
+                                       "w":  1000,
+                                       "h":  1216,
+                                       "foco":  [
+                                                    0.64,
+                                                    0.18
+                                                ],
+                                       "zoom":  1.1
+                                   }
+                               ],
+    "Derevi, Empyrial Tactician":  [
+                                       {
+                                           "arquivo":  "artes/derevi-empyrial-tactician.jpg",
+                                           "artista":  "Michael Komarck",
+                                           "w":  1000,
+                                           "h":  1360,
+                                           "foco":  [
+                                                        0.52,
+                                                        0.2
+                                                    ],
+                                           "zoom":  1.1
+                                       }
+                                   ],
     "Dihada, Binder of Wills":  [
                                     {
                                         "arquivo":  "artes/dihada-binder-of-wills.jpg",
@@ -335,6 +577,32 @@
                                         "zoom":  1
                                     }
                                 ],
+    "Drafna, Founder of Lat-Nam":  [
+                                       {
+                                           "arquivo":  "artes/drafna-founder-of-lat-nam.jpg",
+                                           "artista":  "Lie Setiawan",
+                                           "w":  1000,
+                                           "h":  782,
+                                           "foco":  [
+                                                        0.61,
+                                                        0.2
+                                                    ],
+                                           "zoom":  1.45
+                                       }
+                                   ],
+    "Edgar Markov":  [
+                         {
+                             "arquivo":  "artes/edgar-markov.jpg",
+                             "artista":  "Volkan Baǵa",
+                             "w":  1000,
+                             "h":  750,
+                             "foco":  [
+                                          0.49,
+                                          0.2
+                                      ],
+                             "zoom":  1.3
+                         }
+                     ],
     "Electro, Assaulting Battery":  [
                                         {
                                             "arquivo":  "artes/electro-assaulting-battery.jpg",
@@ -348,6 +616,19 @@
                                             "zoom":  1.2
                                         }
                                     ],
+    "Ellivere of the Wild Court":  [
+                                       {
+                                           "arquivo":  "artes/ellivere-of-the-wild-court.jpg",
+                                           "artista":  "Dmitry Burmak",
+                                           "w":  1000,
+                                           "h":  583,
+                                           "foco":  [
+                                                        0.51,
+                                                        0.44
+                                                    ],
+                                           "zoom":  1.4
+                                       }
+                                   ],
     "Eluge, the Shoreless Sea":  [
                                      {
                                          "arquivo":  "artes/eluge-the-shoreless-sea.jpg",
@@ -374,6 +655,19 @@
                                          "zoom":  1.25
                                      }
                                  ],
+    "Eshki Dragonclaw":  [
+                             {
+                                 "arquivo":  "artes/eshki-dragonclaw.jpg",
+                                 "artista":  "Tran Nguyen",
+                                 "w":  1000,
+                                 "h":  563,
+                                 "foco":  [
+                                              0.43,
+                                              0.32
+                                          ],
+                                 "zoom":  1.3
+                             }
+                         ],
     "Eshki, Temur\u0027s Roar":  [
                                      {
                                          "arquivo":  "artes/eshki-temur-s-roar.jpg",
@@ -400,6 +694,19 @@
                                        "zoom":  1
                                    }
                                ],
+    "Estrid, the Masked":  [
+                               {
+                                   "arquivo":  "artes/estrid-the-masked.jpg",
+                                   "artista":  "Johannes Voss",
+                                   "w":  1000,
+                                   "h":  1373,
+                                   "foco":  [
+                                                0.49,
+                                                0.2
+                                            ],
+                                   "zoom":  1.3
+                               }
+                           ],
     "Etali, Primal Conqueror":  [
                                     {
                                         "arquivo":  "artes/etali-primal-conqueror.jpg",
@@ -413,19 +720,97 @@
                                         "zoom":  1.1
                                     }
                                 ],
-    "Etali, Primal Conqueror // Etali, Primal Sickness":  [
-                                                              {
-                                                                  "arquivo":  "artes/etali-primal-conqueror.jpg",
-                                                                  "artista":  "Ryan Pancoast",
-                                                                  "w":  1000,
-                                                                  "h":  755,
-                                                                  "foco":  [
-                                                                               0.35,
-                                                                               0.4
-                                                                           ],
-                                                                  "zoom":  1.1
-                                                              }
-                                                          ],
+    "Ezuri, Claw of Progress":  [
+                                    {
+                                        "arquivo":  "artes/ezuri-claw-of-progress.jpg",
+                                        "artista":  "James Ryman",
+                                        "w":  1000,
+                                        "h":  726,
+                                        "foco":  [
+                                                     0.38,
+                                                     0.25
+                                                 ],
+                                        "zoom":  1.2
+                                    }
+                                ],
+    "Ezuri, Renegade Leader":  [
+                                   {
+                                       "arquivo":  "artes/ezuri-renegade-leader.jpg",
+                                       "artista":  "Victor Adame Minguez",
+                                       "w":  1000,
+                                       "h":  734,
+                                       "foco":  [
+                                                    0.57,
+                                                    0.18
+                                                ],
+                                       "zoom":  1.25
+                                   }
+                               ],
+    "Felothar, Dawn of the Abzan":  [
+                                        {
+                                            "arquivo":  "artes/felothar-dawn-of-the-abzan.jpg",
+                                            "artista":  "Victor Adame Minguez",
+                                            "w":  1000,
+                                            "h":  563,
+                                            "foco":  [
+                                                         0.5,
+                                                         0.17
+                                                     ],
+                                            "zoom":  1.35
+                                        }
+                                    ],
+    "Fire Lord Azula":  [
+                            {
+                                "arquivo":  "artes/fire-lord-azula.jpg",
+                                "artista":  "Fahmi Fauzi",
+                                "w":  1000,
+                                "h":  724,
+                                "foco":  [
+                                             0.52,
+                                             0.36
+                                         ],
+                                "zoom":  1.2
+                            }
+                        ],
+    "Fire Lord Zuko":  [
+                           {
+                               "arquivo":  "artes/fire-lord-zuko.jpg",
+                               "artista":  "Jo Cordisco",
+                               "w":  1000,
+                               "h":  721,
+                               "foco":  [
+                                            0.45,
+                                            0.3
+                                        ],
+                               "zoom":  1.35
+                           }
+                       ],
+    "Flubs, the Fool":  [
+                            {
+                                "arquivo":  "artes/flubs-the-fool.jpg",
+                                "artista":  "Adam Rex",
+                                "w":  1000,
+                                "h":  716,
+                                "foco":  [
+                                             0.4,
+                                             0.19
+                                         ],
+                                "zoom":  1.3
+                            }
+                        ],
+    "Galazeth Prismari":  [
+                              {
+                                  "arquivo":  "artes/galazeth-prismari.jpg",
+                                  "artista":  "Raymond Swanland",
+                                  "w":  1000,
+                                  "h":  782,
+                                  "foco":  [
+                                               0.4,
+                                               0.3
+                                           ],
+                                  "zoom":  1.2
+                              }
+                          ],
     "Ghyrson Starn, Kelermorph":  [
                                       {
                                           "arquivo":  "artes/ghyrson-starn-kelermorph.jpg",
@@ -439,6 +824,82 @@
                                           "zoom":  1.2
                                       }
                                   ],
+    "Gilanra \u0026 Kraum":  [
+                                 {
+                                     "arquivo":  "artes/gilanra-caller-of-wirewood.jpg",
+                                     "artista":  "Jehan Choo",
+                                     "w":  1000,
+                                     "h":  735,
+                                     "foco":  [
+                                                  0.59,
+                                                  0.17
+                                              ],
+                                     "zoom":  1.2
+                                 },
+                                 {
+                                     "arquivo":  "artes/kraum-ludevic-s-opus.jpg",
+                                     "artista":  "Aaron Miller",
+                                     "w":  1000,
+                                     "h":  743,
+                                     "foco":  [
+                                                  0.5,
+                                                  0.35
+                                              ],
+                                     "zoom":  1
+                                 }
+                             ],
+    "Glarb, Calamity\u0027s Augur":  [
+                                         {
+                                             "arquivo":  "artes/glarb-calamity-s-augur.jpg",
+                                             "artista":  "Bram Sels",
+                                             "w":  1000,
+                                             "h":  721,
+                                             "foco":  [
+                                                          0.59,
+                                                          0.3
+                                                      ],
+                                             "zoom":  1.2
+                                         }
+                                     ],
+    "Godo, Bandit Warlord":  [
+                                 {
+                                     "arquivo":  "artes/godo-bandit-warlord.jpg",
+                                     "artista":  "Paolo Parente",
+                                     "w":  616,
+                                     "h":  452,
+                                     "foco":  [
+                                                  0.36,
+                                                  0.25
+                                              ],
+                                     "zoom":  1.3
+                                 }
+                             ],
+    "Gogo, Master of Mimicry":  [
+                                    {
+                                        "arquivo":  "artes/gogo-master-of-mimicry.jpg",
+                                        "artista":  "Thea Dumitriu",
+                                        "w":  640,
+                                        "h":  871,
+                                        "foco":  [
+                                                     0.52,
+                                                     0.22
+                                                 ],
+                                        "zoom":  1.15
+                                    }
+                                ],
+    "Gogo, Mysterious Mime":  [
+                                  {
+                                      "arquivo":  "artes/gogo-mysterious-mime.jpg",
+                                      "artista":  "Lee Woo-chul",
+                                      "w":  1000,
+                                      "h":  730,
+                                      "foco":  [
+                                                   0.44,
+                                                   0.37
+                                               ],
+                                      "zoom":  1.1
+                                  }
+                              ],
     "G\u0027raha Tia, Scion Reborn":  [
                                           {
                                               "arquivo":  "artes/g-raha-tia-scion-reborn.jpg",
@@ -452,6 +913,45 @@
                                               "zoom":  1
                                           }
                                       ],
+    "Gran-Gran":  [
+                      {
+                          "arquivo":  "artes/gran-gran.jpg",
+                          "artista":  "Arou",
+                          "w":  626,
+                          "h":  457,
+                          "foco":  [
+                                       0.5,
+                                       0.31
+                                   ],
+                          "zoom":  1.4
+                      }
+                  ],
+    "Greasefang, Okiba Boss":  [
+                                   {
+                                       "arquivo":  "artes/greasefang-okiba-boss.jpg",
+                                       "artista":  "Victor Adame Minguez",
+                                       "w":  1000,
+                                       "h":  779,
+                                       "foco":  [
+                                                    0.76,
+                                                    0.36
+                                                ],
+                                       "zoom":  1.2
+                                   }
+                               ],
+    "Gwenom, Remorseless":  [
+                                {
+                                    "arquivo":  "artes/gwenom-remorseless.jpg",
+                                    "artista":  "Lordigan",
+                                    "w":  1000,
+                                    "h":  721,
+                                    "foco":  [
+                                                 0.41,
+                                                 0.3
+                                             ],
+                                    "zoom":  1.3
+                                }
+                            ],
     "Gylwain, Casting Director":  [
                                       {
                                           "arquivo":  "artes/gylwain-casting-director.jpg",
@@ -478,6 +978,19 @@
                                        "zoom":  1.25
                                    }
                                ],
+    "Hakbal of the Surging Soul":  [
+                                       {
+                                           "arquivo":  "artes/hakbal-of-the-surging-soul.jpg",
+                                           "artista":  "Tyler Walpole",
+                                           "w":  1000,
+                                           "h":  562,
+                                           "foco":  [
+                                                        0.49,
+                                                        0.35
+                                                    ],
+                                           "zoom":  1.25
+                                       }
+                                   ],
     "Haktos the Unscarred":  [
                                  {
                                      "arquivo":  "artes/haktos-the-unscarred.jpg",
@@ -543,6 +1056,19 @@
                                     "zoom":  1.3
                                 }
                             ],
+    "Heroes in a Half Shell":  [
+                                   {
+                                       "arquivo":  "artes/heroes-in-a-half-shell.jpg",
+                                       "artista":  "Victor Maury",
+                                       "w":  1000,
+                                       "h":  1249,
+                                       "foco":  [
+                                                    0.48,
+                                                    0.36
+                                                ],
+                                       "zoom":  1
+                                   }
+                               ],
     "Hidetsugu and Kairi":  [
                                 {
                                     "arquivo":  "artes/hidetsugu-and-kairi.jpg",
@@ -570,6 +1096,19 @@
                                      "zoomM":  1
                                  }
                              ],
+    "Irma, Part-Time Mutant":  [
+                                   {
+                                       "arquivo":  "artes/irma-part-time-mutant.jpg",
+                                       "artista":  "Mirko Failoni",
+                                       "w":  626,
+                                       "h":  457,
+                                       "foco":  [
+                                                    0.38,
+                                                    0.33
+                                                ],
+                                       "zoom":  1.05
+                                   }
+                               ],
     "Iroh, Grand Lotus":  [
                               {
                                   "arquivo":  "artes/iroh-grand-lotus.jpg",
@@ -583,6 +1122,19 @@
                                   "zoom":  1.3
                               }
                           ],
+    "Isshin, Two Heavens as One":  [
+                                       {
+                                           "arquivo":  "artes/isshin-two-heavens-as-one.jpg",
+                                           "artista":  "Ryan Pancoast",
+                                           "w":  1000,
+                                           "h":  746,
+                                           "foco":  [
+                                                        0.5,
+                                                        0.25
+                                                    ],
+                                           "zoom":  1.3
+                                       }
+                                   ],
     "Jeska \u0026 Ishai":  [
                                {
                                    "arquivo":  "artes/jeska-thrice-reborn.jpg",
@@ -605,6 +1157,30 @@
                                                 0.33
                                             ],
                                    "zoom":  1.7
+                               }
+                           ],
+    "Jeska \u0026 Krark":  [
+                               {
+                                   "arquivo":  "artes/jeska-thrice-reborn.jpg",
+                                   "artista":  "Yongjae Choi",
+                                   "w":  768,
+                                   "h":  1040,
+                                   "foco":  [
+                                                0.5,
+                                                0.3
+                                            ],
+                                   "zoom":  1.2
+                               },
+                               {
+                                   "arquivo":  "artes/krark-the-thumbless.jpg",
+                                   "artista":  "Mathias Kollros",
+                                   "w":  920,
+                                   "h":  675,
+                                   "foco":  [
+                                                0.55,
+                                                0.35
+                                            ],
+                                   "zoom":  1
                                }
                            ],
     "Jeska \u0026 Kraum":  [
@@ -631,30 +1207,6 @@
                                    "zoom":  1
                                }
                            ],
-    "Jeska, Thrice Reborn \u0026 Krark, the Thumbless":  [
-                                                             {
-                                                                 "arquivo":  "artes/jeska-thrice-reborn.jpg",
-                                                                 "artista":  "Yongjae Choi",
-                                                                 "w":  768,
-                                                                 "h":  1040,
-                                                                 "foco":  [
-                                                                              0.5,
-                                                                              0.3
-                                                                          ],
-                                                                 "zoom":  1.2
-                                                             },
-                                                             {
-                                                                 "arquivo":  "artes/krark-the-thumbless.jpg",
-                                                                 "artista":  "Mathias Kollros",
-                                                                 "w":  920,
-                                                                 "h":  675,
-                                                                 "foco":  [
-                                                                              0.55,
-                                                                              0.35
-                                                                          ],
-                                                                 "zoom":  1
-                                                             }
-                                                         ],
     "Jin Sakai, Ghost of Tsushima":  [
                                          {
                                              "arquivo":  "artes/jin-sakai-ghost-of-tsushima.jpg",
@@ -668,6 +1220,32 @@
                                              "zoom":  1.2
                                          }
                                      ],
+    "Jodah, the Unifier":  [
+                               {
+                                   "arquivo":  "artes/jodah-the-unifier.jpg",
+                                   "artista":  "Ryan Pancoast",
+                                   "w":  768,
+                                   "h":  1024,
+                                   "foco":  [
+                                                0.45,
+                                                0.22
+                                            ],
+                                   "zoom":  1
+                               }
+                           ],
+    "Kalamax, the Stormsire":  [
+                                   {
+                                       "arquivo":  "artes/kalamax-the-stormsire.jpg",
+                                       "artista":  "Nicholas Gregory",
+                                       "w":  1000,
+                                       "h":  744,
+                                       "foco":  [
+                                                    0.33,
+                                                    0.25
+                                                ],
+                                       "zoom":  1.2
+                                   }
+                               ],
     "Kambal, Profiteering Mayor":  [
                                        {
                                            "arquivo":  "artes/kambal-profiteering-mayor.jpg",
@@ -681,6 +1259,56 @@
                                            "zoom":  1.3
                                        }
                                    ],
+    "Karlach \u0026 Flaming Fist":  [
+                                        {
+                                            "arquivo":  "artes/karlach-fury-of-avernus.jpg",
+                                            "artista":  "Billy Christian",
+                                            "w":  1000,
+                                            "h":  781,
+                                            "foco":  [
+                                                         0.61,
+                                                         0.33
+                                                     ],
+                                            "zoom":  1.25
+                                        },
+                                        {
+                                            "arquivo":  "artes/flaming-fist.jpg",
+                                            "artista":  "Diego Gisbert",
+                                            "w":  920,
+                                            "h":  675,
+                                            "foco":  [
+                                                         0.56,
+                                                         0.2
+                                                     ],
+                                            "zoom":  1.2
+                                        }
+                                    ],
+    "Karlov of the Ghost Council":  [
+                                        {
+                                            "arquivo":  "artes/karlov-of-the-ghost-council.jpg",
+                                            "artista":  "Volkan Baǵa",
+                                            "w":  768,
+                                            "h":  432,
+                                            "foco":  [
+                                                         0.51,
+                                                         0.13
+                                                     ],
+                                            "zoom":  1.15
+                                        }
+                                    ],
+    "Kasla, the Broken Halo":  [
+                                   {
+                                       "arquivo":  "artes/kasla-the-broken-halo.jpg",
+                                       "artista":  "Martina Fačková",
+                                       "w":  1000,
+                                       "h":  781,
+                                       "foco":  [
+                                                    0.5,
+                                                    0.27
+                                                ],
+                                       "zoom":  1.3
+                                   }
+                               ],
     "Katara, Waterbending Master":  [
                                         {
                                             "arquivo":  "artes/katara-waterbending-master.jpg",
@@ -707,19 +1335,45 @@
                                   "zoom":  1
                               }
                           ],
-    "Kefka, Court Mage // Kefka, Ruler of Ruin":  [
-                                                      {
-                                                          "arquivo":  "artes/kefka-court-mage.jpg",
-                                                          "artista":  "Xui Ton",
-                                                          "w":  1000,
-                                                          "h":  563,
-                                                          "foco":  [
-                                                                       0.5,
-                                                                       0.4
-                                                                   ],
-                                                          "zoom":  1
-                                                      }
+    "Kenrith, the Returned King":  [
+                                       {
+                                           "arquivo":  "artes/kenrith-the-returned-king.jpg",
+                                           "artista":  "Kieran Yanner",
+                                           "w":  1000,
+                                           "h":  734,
+                                           "foco":  [
+                                                        0.67,
+                                                        0.26
+                                                    ],
+                                           "zoom":  1.3
+                                       }
+                                   ],
+    "Kiora, Behemoth Beckoner":  [
+                                     {
+                                         "arquivo":  "artes/kiora-behemoth-beckoner.jpg",
+                                         "artista":  "Jaime Jones",
+                                         "w":  960,
+                                         "h":  1200,
+                                         "foco":  [
+                                                      0.46,
+                                                      0.22
                                                   ],
+                                         "zoom":  1.4
+                                     }
+                                 ],
+    "Klothys, God of Destiny":  [
+                                    {
+                                        "arquivo":  "artes/klothys-god-of-destiny.jpg",
+                                        "artista":  "Magali Villeneuve",
+                                        "w":  1000,
+                                        "h":  753,
+                                        "foco":  [
+                                                     0.43,
+                                                     0.17
+                                                 ],
+                                        "zoom":  1.2
+                                    }
+                                ],
     "Knuckles the Echidna":  [
                                  {
                                      "arquivo":  "artes/knuckles-the-echidna.jpg",
@@ -733,6 +1387,45 @@
                                      "zoom":  1.15
                                  }
                              ],
+    "Koll, the Forgemaster":  [
+                                  {
+                                      "arquivo":  "artes/koll-the-forgemaster.jpg",
+                                      "artista":  "Bram Sels",
+                                      "w":  1000,
+                                      "h":  735,
+                                      "foco":  [
+                                                   0.5,
+                                                   0.13
+                                               ],
+                                      "zoom":  1.25
+                                  }
+                              ],
+    "Koma, Cosmos Serpent":  [
+                                 {
+                                     "arquivo":  "artes/koma-cosmos-serpent.jpg",
+                                     "artista":  "Jesper Ejsing",
+                                     "w":  1000,
+                                     "h":  793,
+                                     "foco":  [
+                                                  0.42,
+                                                  0.5
+                                              ],
+                                     "zoom":  1.2
+                                 }
+                             ],
+    "Korvold, Fae-Cursed King":  [
+                                     {
+                                         "arquivo":  "artes/korvold-fae-cursed-king.jpg",
+                                         "artista":  "Wisnu Tan",
+                                         "w":  1000,
+                                         "h":  734,
+                                         "foco":  [
+                                                      0.41,
+                                                      0.21
+                                                  ],
+                                         "zoom":  1.3
+                                     }
+                                 ],
     "Kraum \u0026 Reyhan":  [
                                 {
                                     "arquivo":  "artes/kraum-ludevic-s-opus.jpg",
@@ -807,6 +1500,19 @@
                                                                      "zoom":  1.4
                                                                  }
                                                              ],
+    "Leovold, Emissary of Trest":  [
+                                       {
+                                           "arquivo":  "artes/leovold-emissary-of-trest.jpg",
+                                           "artista":  "Magali Villeneuve",
+                                           "w":  768,
+                                           "h":  432,
+                                           "foco":  [
+                                                        0.61,
+                                                        0.2
+                                                    ],
+                                           "zoom":  1.1
+                                       }
+                                   ],
     "Liesa, Shroud of Dusk":  [
                                   {
                                       "arquivo":  "artes/liesa-shroud-of-dusk.jpg",
@@ -820,6 +1526,19 @@
                                       "zoom":  1.2
                                   }
                               ],
+    "Lightning, Army of One":  [
+                                   {
+                                       "arquivo":  "artes/lightning-army-of-one.jpg",
+                                       "artista":  "Shiyu",
+                                       "w":  1000,
+                                       "h":  721,
+                                       "foco":  [
+                                                    0.51,
+                                                    0.33
+                                                ],
+                                       "zoom":  1.15
+                                   }
+                               ],
     "Light-Paws, Emperor\u0027s Voice":  [
                                              {
                                                  "arquivo":  "artes/light-paws-emperor-s-voice.jpg",
@@ -872,19 +1591,6 @@
                                "zoom":  1.1
                            }
                        ],
-    "Lord Windrace":  [
-                          {
-                              "arquivo":  "artes/lord-windgrace.jpg",
-                              "artista":  "Bram Sels",
-                              "w":  1000,
-                              "h":  1360,
-                              "foco":  [
-                                           0.45,
-                                           0.28
-                                       ],
-                              "zoom":  1.1
-                          }
-                      ],
     "Lumra, Bellow of the Woods":  [
                                        {
                                            "arquivo":  "artes/lumra-bellow-of-the-woods.jpg",
@@ -924,19 +1630,6 @@
                                    "zoom":  1.2
                                }
                            ],
-    "Maesltrom Wanderer":  [
-                               {
-                                   "arquivo":  "artes/maelstrom-wanderer.jpg",
-                                   "artista":  "Victor Adame Minguez",
-                                   "w":  1000,
-                                   "h":  734,
-                                   "foco":  [
-                                                0.45,
-                                                0.45
-                                            ],
-                                   "zoom":  1.2
-                               }
-                           ],
     "Magda, Brazen Outlaw":  [
                                  {
                                      "arquivo":  "artes/magda-brazen-outlaw.jpg",
@@ -963,6 +1656,30 @@
                              "zoom":  1.5
                          }
                      ],
+    "Malcolm \u0026 Kediss":  [
+                                  {
+                                      "arquivo":  "artes/malcolm-keen-eyed-navigator.jpg",
+                                      "artista":  "Eric Deschamps",
+                                      "w":  626,
+                                      "h":  457,
+                                      "foco":  [
+                                                   0.4,
+                                                   0.35
+                                               ],
+                                      "zoom":  1.1
+                                  },
+                                  {
+                                      "arquivo":  "artes/kediss-emberclaw-familiar.jpg",
+                                      "artista":  "Jesper Ejsing",
+                                      "w":  1000,
+                                      "h":  694,
+                                      "foco":  [
+                                                   0.47,
+                                                   0.25
+                                               ],
+                                      "zoom":  1.1
+                                  }
+                              ],
     "Malcolm \u0026 Tana":  [
                                 {
                                     "arquivo":  "artes/malcolm-keen-eyed-navigator.jpg",
@@ -987,6 +1704,19 @@
                                     "zoom":  1
                                 }
                             ],
+    "Maralen, Fae Ascendant":  [
+                                   {
+                                       "arquivo":  "artes/maralen-fae-ascendant.jpg",
+                                       "artista":  "Steve Prescott",
+                                       "w":  702,
+                                       "h":  768,
+                                       "foco":  [
+                                                    0.35,
+                                                    0.23
+                                                ],
+                                       "zoom":  1.1
+                                   }
+                               ],
     "Marchesa, Dealer of Death":  [
                                       {
                                           "arquivo":  "artes/marchesa-dealer-of-death.jpg",
@@ -1001,6 +1731,32 @@
                                           "fundoY":  0.13
                                       }
                                   ],
+    "Marneus Calgar":  [
+                           {
+                               "arquivo":  "artes/marneus-calgar.jpg",
+                               "artista":  "Slawomir Maniak",
+                               "w":  1000,
+                               "h":  562,
+                               "foco":  [
+                                            0.49,
+                                            0.27
+                                        ],
+                               "zoom":  1.2
+                           }
+                       ],
+    "Marwyn, the Nurturer":  [
+                                 {
+                                     "arquivo":  "artes/marwyn-the-nurturer.jpg",
+                                     "artista":  "Chris Rahn",
+                                     "w":  1000,
+                                     "h":  750,
+                                     "foco":  [
+                                                  0.61,
+                                                  0.27
+                                              ],
+                                     "zoom":  1.2
+                                 }
+                             ],
     "Miirym, Sentinel Wyrm":  [
                                   {
                                       "arquivo":  "artes/miirym-sentinel-wyrm.jpg",
@@ -1040,6 +1796,19 @@
                             "zoom":  1.2
                         }
                     ],
+    "Ms. Bumbleflower":  [
+                             {
+                                 "arquivo":  "artes/ms-bumbleflower.jpg",
+                                 "artista":  "Marta Nael",
+                                 "w":  822,
+                                 "h":  1000,
+                                 "foco":  [
+                                              0.5,
+                                              0.23
+                                          ],
+                                 "zoom":  1.2
+                             }
+                         ],
     "Muxus, Goblin Grandee":  [
                                   {
                                       "arquivo":  "artes/muxus-goblin-grandee.jpg",
@@ -1053,6 +1822,19 @@
                                       "zoom":  1.15
                                   }
                               ],
+    "Najeela, the Blade-Blossom":  [
+                                       {
+                                           "arquivo":  "artes/najeela-the-blade-blossom.jpg",
+                                           "artista":  "Matt Stewart",
+                                           "w":  1000,
+                                           "h":  771,
+                                           "foco":  [
+                                                        0.71,
+                                                        0.24
+                                                    ],
+                                           "zoom":  1.3
+                                       }
+                                   ],
     "Namor the Sub-Mariner":  [
                                   {
                                       "arquivo":  "artes/namor-the-sub-mariner.jpg",
@@ -1079,6 +1861,19 @@
                                            "zoom":  1.15
                                        }
                                    ],
+    "Neheb, Dreadhorde Champion":  [
+                                       {
+                                           "arquivo":  "artes/neheb-dreadhorde-champion.jpg",
+                                           "artista":  "Igor Kieryluk",
+                                           "w":  1000,
+                                           "h":  734,
+                                           "foco":  [
+                                                        0.6,
+                                                        0.18
+                                                    ],
+                                           "zoom":  1.3
+                                       }
+                                   ],
     "Nick Fury, Agent of S.H.I.E.L.D.":  [
                                              {
                                                  "arquivo":  "artes/nick-fury-agent-of-s-h-i-e-l-d.jpg",
@@ -1092,6 +1887,58 @@
                                                  "zoom":  1.25
                                              }
                                          ],
+    "Niv-Mizzet, Parun":  [
+                              {
+                                  "arquivo":  "artes/niv-mizzet-parun.jpg",
+                                  "artista":  "Svetlin Velinov",
+                                  "w":  1000,
+                                  "h":  750,
+                                  "foco":  [
+                                               0.66,
+                                               0.25
+                                           ],
+                                  "zoom":  1.15
+                              }
+                          ],
+    "Noctis, Heir Apparent":  [
+                                  {
+                                      "arquivo":  "artes/noctis-heir-apparent.jpg",
+                                      "artista":  "Winona Nelson",
+                                      "w":  744,
+                                      "h":  1039,
+                                      "foco":  [
+                                                   0.5,
+                                                   0.2
+                                               ],
+                                      "zoom":  1.35
+                                  }
+                              ],
+    "Noctis, Prince of Lucis":  [
+                                    {
+                                        "arquivo":  "artes/noctis-prince-of-lucis.jpg",
+                                        "artista":  "Jeremy Chong",
+                                        "w":  1000,
+                                        "h":  721,
+                                        "foco":  [
+                                                     0.55,
+                                                     0.25
+                                                 ],
+                                        "zoom":  1.4
+                                    }
+                                ],
+    "Norman Osborn":  [
+                          {
+                              "arquivo":  "artes/norman-osborn.jpg",
+                              "artista":  "Scott M. Fischer",
+                              "w":  626,
+                              "h":  457,
+                              "foco":  [
+                                           0.68,
+                                           0.28
+                                       ],
+                              "zoom":  1.4
+                          }
+                      ],
     "Ob Nixilis, Captive Kingpin":  [
                                         {
                                             "arquivo":  "artes/ob-nixilis-captive-kingpin.jpg",
@@ -1118,6 +1965,19 @@
                                           "zoom":  1.15
                                       }
                                   ],
+    "Orvar, the All-Form":  [
+                                {
+                                    "arquivo":  "artes/orvar-the-all-form.jpg",
+                                    "artista":  "Chase Stone",
+                                    "w":  1000,
+                                    "h":  750,
+                                    "foco":  [
+                                                 0.43,
+                                                 0.14
+                                             ],
+                                    "zoom":  1.3
+                                }
+                            ],
     "Ozai, the Phoenix King":  [
                                    {
                                        "arquivo":  "artes/ozai-the-phoenix-king.jpg",
@@ -1131,6 +1991,43 @@
                                        "zoom":  1.15
                                    }
                                ],
+    "Pantlaza, Sun-Favored":  [
+                                  {
+                                      "arquivo":  "artes/pantlaza-sun-favored.jpg",
+                                      "artista":  "Sam Burley",
+                                      "w":  1000,
+                                      "h":  720,
+                                      "foco":  [
+                                                   0.62,
+                                                   0.25
+                                               ],
+                                      "zoom":  1.2
+                                  }
+                              ],
+    "Pir \u0026 Toothy":  [
+                              {
+                                  "arquivo":  "artes/pir-imaginative-rascal.jpg",
+                                  "artista":  "Zoltan Boros",
+                                  "w":  1000,
+                                  "h":  563,
+                                  "foco":  [
+                                               0.42,
+                                               0.26
+                                           ],
+                                  "zoom":  1.1
+                              },
+                              {
+                                  "arquivo":  "artes/toothy-imaginary-friend.jpg",
+                                  "artista":  "Zoltan Boros",
+                                  "w":  850,
+                                  "h":  500,
+                                  "foco":  [
+                                               0.62,
+                                               0.4
+                                           ],
+                                  "zoom":  1
+                              }
+                          ],
     "Plagon, Lord of the Beach":  [
                                       {
                                           "arquivo":  "artes/plagon-lord-of-the-beach.jpg",
@@ -1183,6 +2080,19 @@
                                             "zoom":  1.2
                                         }
                                     ],
+    "Quintorius, History Chaser":  [
+                                       {
+                                           "arquivo":  "artes/quintorius-history-chaser.jpg",
+                                           "artista":  "Darren Tan",
+                                           "w":  1000,
+                                           "h":  1000,
+                                           "foco":  [
+                                                        0.48,
+                                                        0.3
+                                                    ],
+                                           "zoom":  1.05
+                                       }
+                                   ],
     "Raffine, Scheming Seer":  [
                                    {
                                        "arquivo":  "artes/raffine-scheming-seer.jpg",
@@ -1248,6 +2158,32 @@
                                          "zoom":  1.25
                                      }
                                  ],
+    "Rydia, Summoner of Mist":  [
+                                    {
+                                        "arquivo":  "artes/rydia-summoner-of-mist.jpg",
+                                        "artista":  "Yumi Yaoshida",
+                                        "w":  1000,
+                                        "h":  721,
+                                        "foco":  [
+                                                     0.49,
+                                                     0.22
+                                                 ],
+                                        "zoom":  1.4
+                                    }
+                                ],
+    "Sami, Wildcat Captain":  [
+                                  {
+                                      "arquivo":  "artes/sami-wildcat-captain.jpg",
+                                      "artista":  "Kieran Yanner",
+                                      "w":  1000,
+                                      "h":  563,
+                                      "foco":  [
+                                                   0.61,
+                                                   0.22
+                                               ],
+                                      "zoom":  1.2
+                                  }
+                              ],
     "Sanar, Unfinished Genius":  [
                                      {
                                          "arquivo":  "artes/sanar-unfinished-genius.jpg",
@@ -1274,6 +2210,71 @@
                                              "zoom":  1.6
                                          }
                                      ],
+    "Sefris of the Hidden Ways":  [
+                                      {
+                                          "arquivo":  "artes/sefris-of-the-hidden-ways.jpg",
+                                          "artista":  "Ryan Pancoast",
+                                          "w":  1000,
+                                          "h":  744,
+                                          "foco":  [
+                                                       0.59,
+                                                       0.2
+                                                   ],
+                                          "zoom":  1.35
+                                      }
+                                  ],
+    "Selvala, Heart of the Wilds":  [
+                                        {
+                                            "arquivo":  "artes/selvala-heart-of-the-wilds.jpg",
+                                            "artista":  "Tyler Jacobson",
+                                            "w":  1000,
+                                            "h":  733,
+                                            "foco":  [
+                                                         0.74,
+                                                         0.2
+                                                     ],
+                                            "zoom":  1.2
+                                        }
+                                    ],
+    "Sephiroth, Fabled SOLDIER":  [
+                                      {
+                                          "arquivo":  "artes/sephiroth-fabled-soldier.jpg",
+                                          "artista":  "Wisnu Tan",
+                                          "w":  1000,
+                                          "h":  721,
+                                          "foco":  [
+                                                       0.63,
+                                                       0.27
+                                                   ],
+                                          "zoom":  1.3
+                                      }
+                                  ],
+    "Sephiroth, Fallen Hero":  [
+                                   {
+                                       "arquivo":  "artes/sephiroth-fallen-hero.jpg",
+                                       "artista":  "Ittoku",
+                                       "w":  600,
+                                       "h":  451,
+                                       "foco":  [
+                                                    0.5,
+                                                    0.22
+                                                ],
+                                       "zoom":  1.5
+                                   }
+                               ],
+    "Serah Farron":  [
+                         {
+                             "arquivo":  "artes/serah-farron.jpg",
+                             "artista":  "Carissa Susilo",
+                             "w":  626,
+                             "h":  457,
+                             "foco":  [
+                                          0.47,
+                                          0.28
+                                      ],
+                             "zoom":  1.05
+                         }
+                     ],
     "Shorikai, Genesis Engine":  [
                                      {
                                          "arquivo":  "artes/shorikai-genesis-engine.jpg",
@@ -1287,30 +2288,30 @@
                                          "zoom":  1.1
                                      }
                                  ],
-    "Sidar Kondo of Jamuraa \u0026 Dargo, the Shipwrecker":  [
-                                                                 {
-                                                                     "arquivo":  "artes/sidar-kondo-of-jamuraa.jpg",
-                                                                     "artista":  "Ryan Alexander Lee",
-                                                                     "w":  1000,
-                                                                     "h":  750,
-                                                                     "foco":  [
-                                                                                  0.5,
-                                                                                  0.25
-                                                                              ],
-                                                                     "zoom":  1.3
-                                                                 },
-                                                                 {
-                                                                     "arquivo":  "artes/dargo-the-shipwrecker.jpg",
-                                                                     "artista":  "Zoltan Boros",
-                                                                     "w":  1000,
-                                                                     "h":  735,
-                                                                     "foco":  [
-                                                                                  0.5,
-                                                                                  0.35
-                                                                              ],
-                                                                     "zoom":  1
-                                                                 }
-                                                             ],
+    "Sidar Kondo \u0026 Dargo":  [
+                                     {
+                                         "arquivo":  "artes/sidar-kondo-of-jamuraa.jpg",
+                                         "artista":  "Ryan Alexander Lee",
+                                         "w":  1000,
+                                         "h":  750,
+                                         "foco":  [
+                                                      0.5,
+                                                      0.25
+                                                  ],
+                                         "zoom":  1.3
+                                     },
+                                     {
+                                         "arquivo":  "artes/dargo-the-shipwrecker.jpg",
+                                         "artista":  "Zoltan Boros",
+                                         "w":  1000,
+                                         "h":  735,
+                                         "foco":  [
+                                                      0.5,
+                                                      0.35
+                                                  ],
+                                         "zoom":  1
+                                     }
+                                 ],
     "Sisay, Weatherlight Captain":  [
                                         {
                                             "arquivo":  "artes/sisay-weatherlight-captain.jpg",
@@ -1337,6 +2338,19 @@
                                          "zoom":  1.4
                                      }
                                  ],
+    "Sonic the Hedgehog":  [
+                               {
+                                   "arquivo":  "artes/sonic-the-hedgehog.jpg",
+                                   "artista":  "Evan Stanley",
+                                   "w":  1000,
+                                   "h":  667,
+                                   "foco":  [
+                                                0.72,
+                                                0.5
+                                            ],
+                                   "zoom":  1
+                               }
+                           ],
     "Speedball, New Warrior":  [
                                    {
                                        "arquivo":  "artes/speedball-new-warrior.jpg",
@@ -1350,6 +2364,19 @@
                                        "zoom":  1.2
                                    }
                                ],
+    "Stella Lee, Wild Card":  [
+                                  {
+                                      "arquivo":  "artes/stella-lee-wild-card.jpg",
+                                      "artista":  "Oliver Barrett",
+                                      "w":  1000,
+                                      "h":  583,
+                                      "foco":  [
+                                                   0.58,
+                                                   0.42
+                                               ],
+                                      "zoom":  1.4
+                                  }
+                              ],
     "Susan Foreman \u0026 The Twelfth Doctor":  [
                                                     {
                                                         "arquivo":  "artes/susan-foreman.jpg",
@@ -1374,6 +2401,32 @@
                                                         "zoom":  1.1
                                                     }
                                                 ],
+    "Taigam, Ojutai Master":  [
+                                  {
+                                      "arquivo":  "artes/taigam-ojutai-master.jpg",
+                                      "artista":  "Simon Dominic",
+                                      "w":  1000,
+                                      "h":  748,
+                                      "foco":  [
+                                                   0.46,
+                                                   0.35
+                                               ],
+                                      "zoom":  1.35
+                                  }
+                              ],
+    "Tannuk, Memorial Ensign":  [
+                                    {
+                                        "arquivo":  "artes/tannuk-memorial-ensign.jpg",
+                                        "artista":  "David Auden Nash",
+                                        "w":  1000,
+                                        "h":  750,
+                                        "foco":  [
+                                                     0.53,
+                                                     0.25
+                                                 ],
+                                        "zoom":  1.2
+                                    }
+                                ],
     "Tannuk, Steadfast Second":  [
                                      {
                                          "arquivo":  "artes/tannuk-steadfast-second.jpg",
@@ -1398,6 +2451,19 @@
                                                     0.4
                                                 ],
                                        "zoom":  1.1
+                                   }
+                               ],
+    "Tergrid, God of Fright":  [
+                                   {
+                                       "arquivo":  "artes/tergrid-god-of-fright.jpg",
+                                       "artista":  "Yongjae Choi",
+                                       "w":  1000,
+                                       "h":  752,
+                                       "foco":  [
+                                                    0.54,
+                                                    0.22
+                                                ],
+                                       "zoom":  1.35
                                    }
                                ],
     "Terra, Magical Adept":  [
@@ -1426,6 +2492,84 @@
                                           "zoom":  1
                                       }
                                   ],
+    "Tezzeret, Master of the Bridge":  [
+                                           {
+                                               "arquivo":  "artes/tezzeret-master-of-the-bridge.jpg",
+                                               "artista":  "Chase Stone",
+                                               "w":  1000,
+                                               "h":  1327,
+                                               "foco":  [
+                                                            0.43,
+                                                            0.18
+                                                        ],
+                                               "zoom":  1.3
+                                           }
+                                       ],
+    "Thalia and The Gitrog Monster":  [
+                                          {
+                                              "arquivo":  "artes/thalia-and-the-gitrog-monster.jpg",
+                                              "artista":  "Howard Lyon",
+                                              "w":  1000,
+                                              "h":  1286,
+                                              "foco":  [
+                                                           0.38,
+                                                           0.2
+                                                       ],
+                                              "zoom":  1.05
+                                          }
+                                      ],
+    "The Dalek Emperor":  [
+                              {
+                                  "arquivo":  "artes/the-dalek-emperor.jpg",
+                                  "artista":  "Mark Tedin",
+                                  "w":  1000,
+                                  "h":  748,
+                                  "foco":  [
+                                               0.47,
+                                               0.3
+                                           ],
+                                  "zoom":  1.15
+                              }
+                          ],
+    "The Emperor of Palamecia":  [
+                                     {
+                                         "arquivo":  "artes/the-emperor-of-palamecia.jpg",
+                                         "artista":  "Heonhwa",
+                                         "w":  1000,
+                                         "h":  691,
+                                         "foco":  [
+                                                      0.58,
+                                                      0.22
+                                                  ],
+                                         "zoom":  1.4
+                                     }
+                                 ],
+    "The Infamous Cruelclaw":  [
+                                   {
+                                       "arquivo":  "artes/the-infamous-cruelclaw.jpg",
+                                       "artista":  "Christina Kraus",
+                                       "w":  1000,
+                                       "h":  720,
+                                       "foco":  [
+                                                    0.52,
+                                                    0.27
+                                                ],
+                                       "zoom":  1.2
+                                   }
+                               ],
+    "The Last Ride":  [
+                          {
+                              "arquivo":  "artes/the-last-ride.jpg",
+                              "artista":  "Michele Giorgi",
+                              "w":  1000,
+                              "h":  721,
+                              "foco":  [
+                                           0.4,
+                                           0.5
+                                       ],
+                              "zoom":  1.1
+                          }
+                      ],
     "The Notary Hobbits":  [
                                {
                                    "arquivo":  "artes/the-notary-hobbits.jpg",
@@ -1478,6 +2622,19 @@
                               "zoom":  1.1
                           }
                       ],
+    "Tiamat":  [
+                   {
+                       "arquivo":  "artes/tiamat.jpg",
+                       "artista":  "Chris Rahn",
+                       "w":  1000,
+                       "h":  794,
+                       "foco":  [
+                                    0.54,
+                                    0.4
+                                ],
+                       "zoom":  1.2
+                   }
+               ],
     "Tivit, Seller of Secrets":  [
                                      {
                                          "arquivo":  "artes/tivit-seller-of-secrets.jpg",
@@ -1504,6 +2661,19 @@
                                     "zoom":  1.2
                                 }
                             ],
+    "Tovolar, Dire Overlord":  [
+                                   {
+                                       "arquivo":  "artes/tovolar-dire-overlord.jpg",
+                                       "artista":  "Chris Rahn",
+                                       "w":  1000,
+                                       "h":  808,
+                                       "foco":  [
+                                                    0.55,
+                                                    0.2
+                                                ],
+                                       "zoom":  1.5
+                                   }
+                               ],
     "Trostani, Three Whispers":  [
                                      {
                                          "arquivo":  "artes/trostani-three-whispers.jpg",
@@ -1517,6 +2687,19 @@
                                          "zoom":  1.1
                                      }
                                  ],
+    "Ugin, Eye of the Storms":  [
+                                    {
+                                        "arquivo":  "artes/ugin-eye-of-the-storms.jpg",
+                                        "artista":  "Joshua Raphael",
+                                        "w":  1000,
+                                        "h":  1322,
+                                        "foco":  [
+                                                     0.62,
+                                                     0.2
+                                                 ],
+                                        "zoom":  1.3
+                                    }
+                                ],
     "Ureni of the Unwritten":  [
                                    {
                                        "arquivo":  "artes/ureni-of-the-unwritten.jpg",
@@ -1530,6 +2713,19 @@
                                        "zoom":  1.1
                                    }
                                ],
+    "Uro, Titan of Nature\u0027s Wrath":  [
+                                              {
+                                                  "arquivo":  "artes/uro-titan-of-nature-s-wrath.jpg",
+                                                  "artista":  "Vincent Proce",
+                                                  "w":  1000,
+                                                  "h":  728,
+                                                  "foco":  [
+                                                               0.35,
+                                                               0.27
+                                                           ],
+                                                  "zoom":  1.15
+                                              }
+                                          ],
     "Urza, Chief Artificer":  [
                                   {
                                       "arquivo":  "artes/urza-chief-artificer.jpg",
@@ -1569,6 +2765,19 @@
                                         "zoom":  1.2
                                     }
                                 ],
+    "Vincent Valentine":  [
+                              {
+                                  "arquivo":  "artes/vincent-valentine.jpg",
+                                  "artista":  "Norikatsu Miyoshi",
+                                  "w":  450,
+                                  "h":  328,
+                                  "foco":  [
+                                               0.46,
+                                               0.24
+                                           ],
+                                  "zoom":  1.2
+                              }
+                          ],
     "Vivi Ornitier":  [
                           {
                               "arquivo":  "artes/vivi-ornitier.jpg",
@@ -1582,6 +2791,32 @@
                               "zoom":  1.35
                           }
                       ],
+    "Vivien, Monsters\u0027 Advocate":  [
+                                            {
+                                                "arquivo":  "artes/vivien-monsters-advocate.jpg",
+                                                "artista":  "Lius Lasahido",
+                                                "w":  1000,
+                                                "h":  1329,
+                                                "foco":  [
+                                                             0.52,
+                                                             0.18
+                                                         ],
+                                                "zoom":  1.15
+                                            }
+                                        ],
+    "Voja, Jaws of the Conclave":  [
+                                       {
+                                           "arquivo":  "artes/voja-jaws-of-the-conclave.jpg",
+                                           "artista":  "Valera Lutfullina",
+                                           "w":  1000,
+                                           "h":  730,
+                                           "foco":  [
+                                                        0.33,
+                                                        0.42
+                                                    ],
+                                           "zoom":  1.2
+                                       }
+                                   ],
     "Vraska, Soul of Stone":  [
                                   {
                                       "arquivo":  "artes/vraska-soul-of-stone.jpg",
@@ -1595,6 +2830,19 @@
                                       "zoom":  1.15
                                   }
                               ],
+    "Vren, the Relentless":  [
+                                 {
+                                     "arquivo":  "artes/vren-the-relentless.jpg",
+                                     "artista":  "Kevin Sidharta",
+                                     "w":  1000,
+                                     "h":  730,
+                                     "foco":  [
+                                                  0.48,
+                                                  0.24
+                                              ],
+                                     "zoom":  1.3
+                                 }
+                             ],
     "Wiccan, Rising Magician":  [
                                     {
                                         "arquivo":  "artes/wiccan-rising-magician.jpg",
@@ -1608,6 +2856,30 @@
                                         "zoom":  1.4
                                     }
                                 ],
+    "Wilson \u0026 Flaming Fist":  [
+                                       {
+                                           "arquivo":  "artes/wilson-refined-grizzly.jpg",
+                                           "artista":  "Ilse Gort",
+                                           "w":  1000,
+                                           "h":  781,
+                                           "foco":  [
+                                                        0.4,
+                                                        0.22
+                                                    ],
+                                           "zoom":  1.1
+                                       },
+                                       {
+                                           "arquivo":  "artes/flaming-fist.jpg",
+                                           "artista":  "Diego Gisbert",
+                                           "w":  920,
+                                           "h":  675,
+                                           "foco":  [
+                                                        0.56,
+                                                        0.2
+                                                    ],
+                                           "zoom":  1.2
+                                       }
+                                   ],
     "Wilson \u0026 Noble Heritage":  [
                                          {
                                              "arquivo":  "artes/wilson-refined-grizzly.jpg",
@@ -1658,6 +2930,19 @@
                                           "zoom":  1.1
                                       }
                                   ],
+    "Yawgmoth, Thran Physician":  [
+                                      {
+                                          "arquivo":  "artes/yawgmoth-thran-physician.jpg",
+                                          "artista":  "Mark Winters",
+                                          "w":  1000,
+                                          "h":  750,
+                                          "foco":  [
+                                                       0.56,
+                                                       0.22
+                                                   ],
+                                          "zoom":  1.3
+                                      }
+                                  ],
     "Yoshimaru \u0026 Ardenn":  [
                                     {
                                         "arquivo":  "artes/yoshimaru-ever-faithful.jpg",
@@ -1682,6 +2967,19 @@
                                         "zoom":  1
                                     }
                                 ],
+    "Y\u0027shtola, Night\u0027s Blessed":  [
+                                                {
+                                                    "arquivo":  "artes/y-shtola-night-s-blessed.jpg",
+                                                    "artista":  "Magali Villeneuve",
+                                                    "w":  1000,
+                                                    "h":  721,
+                                                    "foco":  [
+                                                                 0.55,
+                                                                 0.21
+                                                             ],
+                                                    "zoom":  1.4
+                                                }
+                                            ],
     "Yuna, Grand Summoner":  [
                                  {
                                      "arquivo":  "artes/yuna-grand-summoner.jpg",
@@ -1695,6 +2993,32 @@
                                      "zoom":  1.8
                                  }
                              ],
+    "Zada, Hedron Grinder":  [
+                                 {
+                                     "arquivo":  "artes/zada-hedron-grinder.jpg",
+                                     "artista":  "Takotto",
+                                     "w":  1000,
+                                     "h":  754,
+                                     "foco":  [
+                                                  0.51,
+                                                  0.45
+                                              ],
+                                     "zoom":  1.15
+                                 }
+                             ],
+    "Zaxara, the Exemplary":  [
+                                  {
+                                      "arquivo":  "artes/zaxara-the-exemplary.jpg",
+                                      "artista":  "Simon Dominic",
+                                      "w":  1000,
+                                      "h":  751,
+                                      "foco":  [
+                                                   0.47,
+                                                   0.3
+                                               ],
+                                      "zoom":  1
+                                  }
+                              ],
     "Zirda, the Dawnwaker":  [
                                  {
                                      "arquivo":  "artes/zirda-the-dawnwaker.jpg",

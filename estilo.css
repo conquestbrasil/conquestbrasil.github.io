@@ -230,6 +230,13 @@ html, body { overflow-x: clip; } /* no celular, nada pode vazar para a direita (
 .seletor-sd select option { background: var(--preto); font-style: normal; }
 .seletor-sd .btn-seta { border-color: var(--vermelho); color: var(--vermelho); }
 .seletor-sd .btn-seta:hover:not(:disabled) { background: var(--vermelho); color: #fff; }
+/* seletor de season da Temporada, no azul do site */
+.tp-cab { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-bottom: 20px; }
+.tp-cab .titulo { margin: 0; }
+.seletor-tp select { background: var(--azul); color: #fff; font-style: italic; letter-spacing: .03em; }
+.seletor-tp select option { background: #fff; color: var(--azul-3); font-style: normal; }
+.seletor-tp .btn-seta { border-color: var(--azul); color: var(--azul); }
+.seletor-tp .btn-seta:hover:not(:disabled) { background: var(--azul); color: #fff; }
 .titulo-sd { margin: 0 0 6px -8px; line-height: 0; }
 .titulo-sd img { width: min(420px, 80vw); height: auto; }
 /* Cards do Showdown (SVG do cards.js): 1 por linha no celular, 2 no tablet, 3 no computador */
@@ -276,7 +283,8 @@ html, body { overflow-x: clip; } /* no celular, nada pode vazar para a direita (
   .col-rot span { font-size: 9px; letter-spacing: -.02em; }
   .col-val { font-size: 11px; }
   .sd-cab { flex-direction: column; align-items: stretch; }
-  .seletor-sd select { min-width: 0; }
+  .tp-cab { flex-direction: column; align-items: stretch; }
+  .seletor-sd select, .seletor-tp select { min-width: 0; }
 }
 @media (max-width: 480px) { .menu a:nth-child(4) { display: none; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }

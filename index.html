@@ -101,12 +101,20 @@
     </section>
 
     <section id="temporada" class="bloco">
-      <h2 class="titulo">Temporada <span id="ano">2026</span></h2>
+      <div class="tp-cab">
+        <h2 class="titulo">Temporada <span id="ano"></span></h2>
+        <div class="seletor seletor-tp" role="group" aria-label="Escolher season">
+          <button class="btn-seta" id="tp-ant" aria-label="Season anterior">‹</button>
+          <select id="sel-temporada" aria-label="Season"></select>
+          <button class="btn-seta" id="tp-prox" aria-label="Próxima season">›</button>
+        </div>
+      </div>
       <div class="tiles" id="tiles"></div>
 
       <div class="painel">
         <h3 class="sub">Eventos por mês</h3>
         <div class="colunas" id="por-mes"></div>
+        <div class="col-rot" id="por-mes-rot"></div>
       </div>
 
       <div class="painel">
@@ -143,6 +151,7 @@
       <div class="filtros">
         <input type="search" id="busca" placeholder="Buscar player, comandante ou loja…" aria-label="Buscar">
         <select id="filtro-loja" aria-label="Filtrar por loja"><option value="">Todas as lojas</option></select>
+        <select id="filtro-temporada" aria-label="Filtrar por season"><option value="">Todas as seasons</option></select>
         <span class="contagem" id="contagem"></span>
       </div>
       <div class="tabela-wrap">

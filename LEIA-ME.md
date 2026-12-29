@@ -11,7 +11,7 @@ Site simples (HTML, CSS e JavaScript, sem nada para instalar) que mostra os camp
 | `app.js` | interatividade. No topo ficam a lista de **lojas** (nome e cidade) e os **apelidos** (mesmo player com nomes diferentes) |
 | `dados.json` | os dados da planilha, gerados pelo script |
 | `assets/` | logos |
-| `_ferramentas/Atualizar dados.ps1` | baixa a planilha e gera o `dados.json` (por enquanto só 2026). As abas de 2025 com o ano errado nas datas (ex.: `DEZ (14 a 20)` de 2025, gravada como 2026) são ignoradas: o script lê as abas da mais nova para a mais antiga e pula, com aviso, qualquer aba mais recente que uma já lida |
+| `_ferramentas/Atualizar dados.ps1` | baixa a planilha e gera o `dados.json` (todas as semanas desde 2025). Linhas sem campeão (`***` ou `xxx`) são ignoradas; linha com campeão e saldo, mas comandante `***`, entra sem comandante. As abas são lidas da mais nova para a mais antiga; uma aba fora dessa ordem é ignorada, com aviso (conferir o ano das datas). Quatro torneios de junho de 2025 sem loja na planilha recebem a loja por uma lista no próprio script (`$lojaQueFalta`) |
 | `_ferramentas/Preparar artes.ps1` | pega a arte de cada comandante na pasta **Artes MTG** (se faltar ou for pequena, baixa do **mtgpics** e salva lá com o nome oficial), faz uma cópia leve em `artes/` e gera o `artes.json`. Sem arte local, o site usa a do Scryfall |
 | `artes/`, `artes.json` | artes dos comandantes usadas no site (cópias leves; comandante repetido reaproveita a que já existe) |
 | `_ferramentas/enquadramento.json` | enquadramento de cada arte, como nos slides: `foco` [x, y] = ponto do rosto (0 a 1) e `zoom`. Opcional: `zoomM`, um zoom só para o card do celular (a arte lá é mais larga e corta mais em altura; use 1 quando o rosto for grande e ficar cortado). Opcional: `fundoY`, só para o fundo da seção Showdown: desce a arte (0.13 = 13%) quando o rosto fica alto demais e some atrás do menu ou da tabela. Opcional: `arte` (e `artista`, o crédito), para usar outra versão da arte, ex.: `"arte":"Ishai, Ojutai Dragonspeaker (Borderless)"`. Arte nova sem entrada fica centralizada: acrescentar aqui e rodar o `Preparar artes.ps1` de novo |
@@ -28,6 +28,12 @@ Site simples (HTML, CSS e JavaScript, sem nada para instalar) que mostra os camp
 5. Conferir no servidor local (`Servidor local.ps1`) e fazer um commit na pasta `Site Report` (git que vem no GitHub Desktop: `%LOCALAPPDATA%\GitHubDesktop\app-*\resources\app\git\cmd\git.exe`).
 6. No GitHub Desktop, clicar em **Push origin**. Em 1 a 2 minutos o site atualiza.
 
+## Seasons da Temporada
+
+- Season = **semestre da data do evento**: `2026/1` vai de janeiro a junho e `2026/2`, de julho a dezembro. A season nova aparece sozinha no seletor quando entra o primeiro evento dela.
+- Os números, o gráfico por mês e o ranking mostram a season escolhida. O Histórico tem filtro próprio e, ao clicar num nome do ranking, abre na mesma season.
+- O Showdown não segue os semestres: tem as seasons dele, de 12 edições (abaixo).
+
 ## Showdown: seasons e fundo
 
 - A seção do Showdown tem um seletor de season (igual ao das semanas). Para começar uma season nova, escrever **SEASON 2** (ou TEMPORADA 2) numa linha da coluna E da aba do Showdown, acima da primeira edição dela; as edições abaixo dessa linha entram na Season 2. Também vale uma aba nova com "Season 2" no nome. Sem nada disso, tudo é Season 1.
@@ -36,7 +42,7 @@ Site simples (HTML, CSS e JavaScript, sem nada para instalar) que mostra os camp
 
 ## Onde está publicado
 
-**GitHub Pages:** repositório público `gaboozera/reportconquestbrasil` (Settings › Pages › branch `main`, pasta `/ (root)`). Site: https://gaboozera.github.io/reportconquestbrasil/
+**GitHub Pages:** repositório público `conquestbrasil/conquestbrasil.github.io` (Settings › Pages › branch `main`, pasta `/ (root)`). Site: https://conquestbrasil.github.io/
 
 A pasta `_ferramentas/` não vai para o GitHub (está no `.gitignore`).
 

@@ -19,6 +19,15 @@ const LOJAS = {
   balboashobbygames: { nome: "Balboa's Hobby Games", cidade: 'Fortaleza-CE' },
   smashnplay: { nome: "Smash n' Play", cidade: 'Brasília-DF' },
   nexuscardgameclub: { nome: 'Nexus Card Game Club', cidade: 'São Luís-MA' },
+  asgardbrasilia: { nome: 'Asgard Brasília', cidade: 'Brasília-DF' },
+  jogarudf: { nome: 'J.O.G.A.R (UDF)', cidade: 'Brasília-DF' },
+  dragontempleofgames: { nome: 'Dragon: Temple of Games', cidade: 'Goiânia-GO' },
+  jalmingames: { nome: 'Jalmin Games', cidade: 'Goiânia-GO' },
+  conquestcasual: { nome: 'Conquest Casual', cidade: 'Goiânia-GO' },
+  conquestclandestino: { nome: 'Conquest Clandestino', cidade: 'Goiânia-GO' },
+  pikaquest: { nome: 'Pikaquest', cidade: 'Goiânia-GO' },
+  invitationbsbseriea: { nome: 'Invitation BSB Série A', cidade: 'Brasília-DF' },
+  invitationbsbserieb: { nome: 'Invitation BSB Série B', cidade: 'Brasília-DF' },
   utopiagamesandfood: { nome: 'Utopia Games and Food', cidade: 'Brasília-DF' },
 };
 // Nome de cada player = nome atual do perfil no ManaSync (padronização da planilha, 04/12/2026).
@@ -27,6 +36,24 @@ const LOJAS = {
 // Capa do report no Instagram de cada semana (início da semana → comandante), da seção 12 das REGRAS do Report
 // Se o comandante foi campeão mais de uma vez na semana, o destaque vai para o melhor resultado.
 const CAPAS = {
+  '2025-06-15': 'Marwyn, the Nurturer',
+  '2025-06-22': 'Celes, Rune Knight',
+  '2025-06-29': 'Vivi Ornitier',
+  '2025-07-06': 'The Ur-Dragon',
+  '2025-07-13': 'Pir & Toothy',
+  '2025-07-20': 'Lightning, Army of One',
+  '2025-07-27': 'Breena, the Demagogue',
+  '2025-08-03': 'Ms. Bumbleflower',
+  '2025-08-10': 'Voja, Jaws of the Conclave',
+  '2025-08-24': 'Celes, Rune Knight',
+  '2025-10-19': 'Deadpool, Trading Card',
+  '2025-10-26': 'Ajani, Nacatl Pariah',
+  '2025-11-09': 'Noctis, Prince of Lucis',
+  '2025-11-16': 'The Infamous Cruelclaw',
+  '2025-12-07': 'Klothys, God of Destiny',
+  '2025-12-14': 'Vren, the Relentless',
+  '2025-12-21': 'Shorikai, Genesis Engine',
+  '2025-12-28': 'Terra, Magical Adept',
   '2026-01-18': 'Ozai, the Phoenix King',
   '2026-01-25': 'Kefka, Court Mage',
   '2026-02-01': 'Electro, Assaulting Battery',
@@ -132,6 +159,9 @@ const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const chave = (t) => String(t ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
 const data = (iso) => new Date(iso + 'T12:00:00');
 const ddmm = (iso) => iso.slice(8, 10) + '/' + iso.slice(5, 7);
+// Season do report = semestre da data do evento: jan a jun = 2026/1, jul a dez = 2026/2.
+// (A season do Showdown é outra coisa: vem da planilha e conta 12 edições.)
+const temporadaDe = (iso) => iso.slice(0, 4) + '/' + (+iso.slice(5, 7) <= 6 ? 1 : 2);
 const saldoTxt = (s) => (s ? `${s.v}-${s.d}-${s.e}` : '–');
 const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
 
@@ -151,7 +181,8 @@ function mostrarSemana(i) {
   $('#sel-semana').value = String(semanaAtual);
   $('#ant').disabled = semanaAtual >= DADOS.semanas.length - 1;
   $('#prox').disabled = semanaAtual === 0;
-  $('#periodo').textContent = `de ${ddmm(s.inicio)} à ${ddmm(s.fim)}, ${s.inicio.slice(0, 4)}`;
+  const [anoI, anoF] = [s.inicio.slice(0, 4), s.fim.slice(0, 4)];
+  $('#periodo').textContent = anoI === anoF ? `de ${ddmm(s.inicio)} à ${ddmm(s.fim)}, ${anoI}` : `de ${ddmm(s.inicio)}/${anoI} à ${ddmm(s.fim)}/${anoF}`;
   const totalPlayers = evs.reduce((t, e) => t + (e.players || 0), 0);
   const maior = Math.max(...evs.map((e) => e.players || 0));
   $('#resumo-semana').innerHTML = `
@@ -171,9 +202,11 @@ function mostrarSemana(i) {
 }
 
 /* ---------------- Temporada ---------------- */
+// Seletor por semestre: a season mais nova é a 0. Números, gráfico e rankings contam só a season escolhida.
+let TEMPORADAS = [], temporadaAtual = 0, EVENTOS_T = [];
 function agrupar(campo) {
   const g = new Map();
-  for (const e of EVENTOS) {
+  for (const e of EVENTOS_T) {
     let nome = campo === 'loja' ? infoLoja(e.loja).nome : e[campo];
     if (campo === 'comandante') nome = nome.split('//')[0].trim();
     const k = chave(nome);
@@ -187,33 +220,41 @@ function agrupar(campo) {
   for (const x of g.values()) x.nome = Object.entries(x.variantes).sort((a, b) => b[1] - a[1])[0][0];
   return [...g.values()].sort((a, b) => b.n - a.n || b.v - a.v || b.players - a.players || a.nome.localeCompare(b.nome));
 }
-function mostrarTemporada() {
-  const ano = DADOS.semanas[0].inicio.slice(0, 4);
-  $('#ano').textContent = ano;
-  const soma = EVENTOS.reduce((t, e) => t + (e.players || 0), 0);
+function mostrarTemporada(i) {
+  temporadaAtual = Math.max(0, Math.min(TEMPORADAS.length - 1, i));
+  const t = TEMPORADAS[temporadaAtual];
+  EVENTOS_T = EVENTOS.filter((e) => temporadaDe(e.data) === t);
+  rankingTodos = false;
+  $('#ano').textContent = t;
+  $('#sel-temporada').value = String(temporadaAtual);
+  $('#tp-ant').disabled = temporadaAtual >= TEMPORADAS.length - 1;
+  $('#tp-prox').disabled = temporadaAtual === 0;
+  const semanas = DADOS.semanas.filter((s) => s.eventos.some((e) => temporadaDe(e.data) === t)).length;
+  const soma = EVENTOS_T.reduce((t, e) => t + (e.players || 0), 0);
   const tiles = [
-    [EVENTOS.length, 'eventos'], [DADOS.semanas.length, 'semanas de report'], [soma.toLocaleString('pt-BR'), 'vagas jogadas'],
+    [EVENTOS_T.length, 'eventos'], [semanas, 'semanas de report'], [soma.toLocaleString('pt-BR'), 'vagas jogadas'],
     [agrupar('player').length, 'campeões diferentes'], [agrupar('comandante').length, 'comandantes campeões'], [agrupar('loja').length, 'lojas'],
   ];
   $('#tiles').innerHTML = tiles.map(([n, t]) => `<div class="tile"><b>${n}</b><span>${t}</span></div>`).join('');
 
   // eventos por mês
   const porMes = Array(12).fill(0);
-  for (const e of EVENTOS) porMes[data(e.data).getMonth()]++;
-  const ultimo = Math.max(...EVENTOS.map((e) => data(e.data).getMonth()));
-  const meses = porMes.slice(0, ultimo + 1);
+  for (const e of EVENTOS_T) porMes[data(e.data).getMonth()]++;
+  const comEvento = EVENTOS_T.map((e) => data(e.data).getMonth());
+  const primeiro = Math.min(...comEvento);
+  const meses = porMes.slice(primeiro, Math.max(...comEvento) + 1);
   const max = Math.max(...meses);
   $('#por-mes').innerHTML = meses.map((n, i) =>
-    `<div class="col" data-dica="<b>${MESES[i].toUpperCase()}</b>: ${plural(n, 'evento', 'eventos')}"><span class="col-val">${n || ''}</span><div class="col-barra" style="height:${(n / max) * 100}%"></div></div>`).join('');
-  $('#por-mes').insertAdjacentHTML('afterend', `<div class="col-rot">${meses.map((_, i) => `<span>${MESES[i]}</span>`).join('')}</div>`);
+    `<div class="col" data-dica="<b>${MESES[primeiro + i].toUpperCase()}</b>: ${plural(n, 'evento', 'eventos')}"><span class="col-val">${n || ''}</span><div class="col-barra" style="height:calc((100% - 26px) * ${(n / max).toFixed(3)})"></div></div>`).join('');
+  $('#por-mes-rot').innerHTML = meses.map((_, i) => `<span>${MESES[primeiro + i]}</span>`).join('');
   mostrarRanking();
 }
 function mostrarRanking() {
   const lista = agrupar(rankingTipo);
   const notas = {
-    player: 'Títulos na temporada. Clique num nome para ver as vitórias.',
+    player: 'Títulos na season. Clique num nome para ver as vitórias.',
     comandante: 'Comandantes com mais títulos. Clique para ver quem jogou.',
-    loja: 'Eventos válidos (6+ players) por loja.',
+    loja: 'Eventos por loja na season.',
   };
   $('#nota-ranking').textContent = notas[rankingTipo];
   const vis = rankingTodos ? lista : lista.slice(0, 10);
@@ -233,8 +274,10 @@ function mostrarRanking() {
 function mostrarHistorico() {
   const termo = chave($('#busca').value);
   const loja = $('#filtro-loja').value;
+  const temp = $('#filtro-temporada').value;
   const lista = EVENTOS.filter((e) => {
     if (loja && infoLoja(e.loja).nome !== loja) return false;
+    if (temp && temporadaDe(e.data) !== temp) return false;
     if (!termo) return true;
     return [e.player, e.comandante, infoLoja(e.loja).nome].some((t) => chave(t).includes(termo));
   });
@@ -243,7 +286,7 @@ function mostrarHistorico() {
     const l = infoLoja(e.loja);
     const dia = DIAS[data(e.data).getDay()].slice(0, 3);
     return `<tr>
-      <td class="data"><b>${ddmm(e.data)}</b> ${dia}</td>
+      <td class="data"><b>${ddmm(e.data)}/${e.data.slice(2, 4)}</b> ${dia}</td>
       <td>${e.lojaLink ? `<a href="${esc(e.lojaLink)}" target="_blank" rel="noopener">${esc(l.nome)}</a>` : esc(l.nome)}</td>
       <td>${esc(e.player)}</td>
       <td>${!e.comandante ? '—' : e.deck ? `<a href="${esc(e.deck)}" target="_blank" rel="noopener">${esc(e.comandante)}</a>` : esc(e.comandante)}</td>
@@ -303,8 +346,13 @@ async function iniciar() {
   for (const s of DADOS.showdown) s.player = nomeOficial(s.player);
   EVENTOS = DADOS.semanas.flatMap((s) => s.eventos).sort((a, b) => b.data.localeCompare(a.data) || (b.players || 0) - (a.players || 0));
 
-  $('#sel-semana').innerHTML = DADOS.semanas.map((s, i) =>
-    `<option value="${i}">${ddmm(s.inicio)} a ${ddmm(s.fim)} · ${plural(s.eventos.length, 'evento', 'eventos')}</option>`).join('');
+  // lista de semanas agrupada por season (a semana que vira o semestre fica na season em que começou)
+  const grupos = new Map();
+  DADOS.semanas.forEach((s, i) => {
+    const t = temporadaDe(s.inicio);
+    grupos.set(t, (grupos.get(t) || '') + `<option value="${i}">${ddmm(s.inicio)} a ${ddmm(s.fim)} · ${plural(s.eventos.length, 'evento', 'eventos')}</option>`);
+  });
+  $('#sel-semana').innerHTML = [...grupos].map(([t, o]) => `<optgroup label="Season ${t}">${o}</optgroup>`).join('');
   $('#sel-semana').addEventListener('change', (e) => mostrarSemana(+e.target.value));
   $('#ant').addEventListener('click', () => mostrarSemana(semanaAtual + 1));
   $('#prox').addEventListener('click', () => mostrarSemana(semanaAtual - 1));
@@ -319,7 +367,14 @@ async function iniciar() {
   mostrarSemana(idx < 0 ? 0 : idx);
   document.fonts.ready.then(() => document.querySelectorAll('#cards .card').forEach(ajustar)); // a fonte muda a largura dos textos
 
-  mostrarTemporada();
+  TEMPORADAS = [...new Set(EVENTOS.map((e) => temporadaDe(e.data)))].sort().reverse();
+  $('#sel-temporada').innerHTML = TEMPORADAS.map((t, i) => `<option value="${i}">SEASON ${t}</option>`).join('');
+  $('#filtro-temporada').insertAdjacentHTML('beforeend', TEMPORADAS.map((t) => `<option value="${t}">Season ${t}</option>`).join(''));
+  $('#sel-temporada').addEventListener('change', (e) => mostrarTemporada(+e.target.value));
+  $('#tp-ant').addEventListener('click', () => mostrarTemporada(temporadaAtual + 1));
+  $('#tp-prox').addEventListener('click', () => mostrarTemporada(temporadaAtual - 1));
+  $('#filtro-temporada').addEventListener('change', mostrarHistorico);
+  mostrarTemporada(0);
   $('#abas-ranking').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
     rankingTipo = b.dataset.r; rankingTodos = false;
@@ -331,6 +386,7 @@ async function iniciar() {
     const b = e.target.closest('[data-busca]'); if (!b) return;
     if (rankingTipo === 'loja') { $('#busca').value = ''; $('#filtro-loja').value = b.dataset.busca; }
     else { $('#busca').value = b.dataset.busca; $('#filtro-loja').value = ''; }
+    $('#filtro-temporada').value = TEMPORADAS[temporadaAtual]; // o histórico abre na mesma season do ranking
     mostrarHistorico();
     $('#historico').scrollIntoView();
   });
